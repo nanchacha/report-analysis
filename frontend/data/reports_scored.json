@@ -74,74 +74,6 @@
     "code": "192820"
   },
   {
-    "stock": "한국콜마",
-    "count": 9,
-    "reports": [
-      {
-        "title": "선케어 글로벌 1위를 향해!",
-        "broker": "교보증권",
-        "date": "26.08.13",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/62/20260813_company_1518000.pdf"
-      },
-      {
-        "title": "하반기는 더 크다",
-        "broker": "하나증권",
-        "date": "26.08.13",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/57/20260813_company_772458000.pdf"
-      },
-      {
-        "title": "창사 이래 최대 실적, 남은 건 CAPA뿐",
-        "broker": "유안타증권",
-        "date": "26.08.13",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/18/20260813_company_742547000.pdf"
-      },
-      {
-        "title": "ODM 대장주다운 실적",
-        "broker": "SK증권",
-        "date": "26.08.13",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/64/20260813_company_458166000.pdf"
-      },
-      {
-        "title": "2Q26 Review: 분기 영업이익 1,000억 돌파",
-        "broker": "유진투자증권",
-        "date": "26.08.13",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/63/20260813_company_103184000.pdf"
-      },
-      {
-        "title": "3Q26은 더 좋대요!",
-        "broker": "신한투자증권",
-        "date": "26.08.13",
-        "pdf_url": ""
-      },
-      {
-        "title": "강력한 기초 체력",
-        "broker": "IBK투자증권",
-        "date": "26.08.13",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/40/20260813_company_964577000.pdf"
-      },
-      {
-        "title": "달라진 체력, 달라진 실적",
-        "broker": "한화투자증권",
-        "date": "26.08.12",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/16/20260812_company_120998000.pdf"
-      },
-      {
-        "title": "업황 강세에 글로벌 MNC 모멘텀까지",
-        "broker": "SK증권",
-        "date": "26.09.07",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/64/20260907_company_598699000.pdf"
-      }
-    ],
-    "scores": {
-      "attention": 25,
-      "momentum": 25,
-      "technical": 25,
-      "fundamental": 5,
-      "total": 80
-    },
-    "code": "161890"
-  },
-  {
     "stock": "롯데웰푸드",
     "count": 7,
     "reports": [
@@ -396,66 +328,128 @@
     "code": "030200"
   },
   {
-    "stock": "BGF리테일",
+    "stock": "한국금융지주",
     "count": 8,
     "reports": [
       {
-        "title": "매출 성장과 영업 레버리지 효과 동시 경험 ..",
-        "broker": "삼성증권",
-        "date": "26.08.12",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/78/20260812_company_383198000.pdf"
-      },
-      {
-        "title": "2Q26 Review: 일회성 비용에도 역대 최대 실..",
-        "broker": "유진투자증권",
+        "title": "2Q26 Re: 국내 증시 호조에 기반한 실적 서프..",
+        "broker": "키움증권",
         "date": "26.08.11",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/63/20260811_company_429021000.pdf"
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/39/20260811_company_909105000.pdf"
       },
       {
-        "title": "2Q26 Review : 비운의 천재",
-        "broker": "한화투자증권",
+        "title": "2Q26 Reivew: 증권 실적 호조 및 계열사 손익..",
+        "broker": "교보증권",
         "date": "26.08.07",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/16/20260807_company_215517000.pdf"
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/62/20260807_company_580524000.pdf"
       },
       {
-        "title": "확대되는 외국인 인바운드 효과",
+        "title": "2Q26 Re - 업황 둔화 우려는 충분히 반영된 ..",
         "broker": "하나증권",
         "date": "26.08.07",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/57/20260807_company_205297000.pdf"
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/57/20260807_company_609680000.pdf"
       },
       {
-        "title": "극성수기가 길어지고 외국인 매출이 가파르게..",
+        "title": "펀더로 압도해버림",
         "broker": "대신증권",
         "date": "26.08.07",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/15/20260807_company_157983000.pdf"
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/15/20260807_company_72733000.pdf"
       },
       {
-        "title": "좋다라고 밖에 표현할 수 없는 실적!",
-        "broker": "IBK투자증권",
-        "date": "26.08.07",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/40/20260807_company_107782000.pdf"
-      },
-      {
-        "title": "편의점으로 바통 터치",
+        "title": "업황은 같은데 보법이 다르네",
         "broker": "신한투자증권",
         "date": "26.08.07",
         "pdf_url": ""
       },
       {
-        "title": "2분기도 시장 기대치 상회",
-        "broker": "키움증권",
+        "title": "거래대금은 거들 뿐",
+        "broker": "iM증권",
         "date": "26.08.07",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/39/20260807_company_790437000.pdf"
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/61/20260807_company_166057000.pdf"
+      },
+      {
+        "title": "2Q26 Review: 1조 야르~",
+        "broker": "SK증권",
+        "date": "26.08.07",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/64/20260807_company_389215000.pdf"
+      },
+      {
+        "title": "KDB생명 인수 우선협상대상자 선정",
+        "broker": "신한투자증권",
+        "date": "26.08.14",
+        "pdf_url": ""
       }
     ],
     "scores": {
       "attention": 25,
-      "momentum": 15,
-      "technical": 25,
+      "momentum": 25,
+      "technical": 15,
       "fundamental": 5,
       "total": 70
     },
-    "code": "282330"
+    "code": "071050"
+  },
+  {
+    "stock": "LIG디펜스앤에어로스페이스",
+    "count": 8,
+    "reports": [
+      {
+        "title": "2Q26 Review: 고성장에 변함은 없습니다",
+        "broker": "대신증권",
+        "date": "26.08.10",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/15/20260810_company_653831000.pdf"
+      },
+      {
+        "title": "단기 실적보다 캐파 증설이 함의하는 바에 주..",
+        "broker": "SK증권",
+        "date": "26.08.10",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/64/20260810_company_570346000.pdf"
+      },
+      {
+        "title": "소나기에 연연하지 말고 불어오는 동남풍을 ..",
+        "broker": "DS투자증권",
+        "date": "26.08.07",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/66/20260807_company_321552000.pdf"
+      },
+      {
+        "title": "2Q26 Re: 천궁-II 수요 폭발 중",
+        "broker": "유안타증권",
+        "date": "26.08.07",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/18/20260807_company_111922000.pdf"
+      },
+      {
+        "title": "실적과 수주, 길게 보면 폭발적 성장",
+        "broker": "유진투자증권",
+        "date": "26.08.07",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/63/20260807_company_587851000.pdf"
+      },
+      {
+        "title": "실적보다 수주, 커지는 수요",
+        "broker": "신한투자증권",
+        "date": "26.08.07",
+        "pdf_url": ""
+      },
+      {
+        "title": "실망할 때가 아닐텐데요",
+        "broker": "iM증권",
+        "date": "26.08.07",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/61/20260807_company_826905000.pdf"
+      },
+      {
+        "title": "높은 수주 가시성과 증설이 이끌 성장",
+        "broker": "키움증권",
+        "date": "26.08.07",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/39/20260807_company_76438000.pdf"
+      }
+    ],
+    "scores": {
+      "attention": 25,
+      "momentum": 25,
+      "technical": 15,
+      "fundamental": 5,
+      "total": 70
+    },
+    "code": "079550"
   },
   {
     "stock": "현대해상",
@@ -520,6 +514,56 @@
     "code": "001450"
   },
   {
+    "stock": "미래에셋증권",
+    "count": 6,
+    "reports": [
+      {
+        "title": "2Q26 Review: 2026년 수익구조 고도화의 시작",
+        "broker": "교보증권",
+        "date": "26.08.13",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/62/20260813_company_763260000.pdf"
+      },
+      {
+        "title": "2026년 2분기 컨퍼런스 콜 요약",
+        "broker": "하나증권",
+        "date": "26.08.13",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/57/20260813_company_268654000.pdf"
+      },
+      {
+        "title": "우주에 묻혀버린 양호한 실적",
+        "broker": "유안타증권",
+        "date": "26.08.13",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/18/20260813_company_663165000.pdf"
+      },
+      {
+        "title": "2Q26 Re: 단기 실적 변동성과 장기 확고한 방..",
+        "broker": "키움증권",
+        "date": "26.08.13",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/39/20260813_company_368776000.pdf"
+      },
+      {
+        "title": "사상 최대 실적",
+        "broker": "신한투자증권",
+        "date": "26.08.13",
+        "pdf_url": ""
+      },
+      {
+        "title": "2Q26 Review: 역대급 실적. 하반기 변동성 관..",
+        "broker": "SK증권",
+        "date": "26.08.13",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/64/20260813_company_264239000.pdf"
+      }
+    ],
+    "scores": {
+      "attention": 25,
+      "momentum": 15,
+      "technical": 25,
+      "fundamental": 5,
+      "total": 70
+    },
+    "code": "006800"
+  },
+  {
     "stock": "산일전기",
     "count": 6,
     "reports": [
@@ -568,6 +612,50 @@
       "total": 70
     },
     "code": "062040"
+  },
+  {
+    "stock": "메리츠금융지주",
+    "count": 5,
+    "reports": [
+      {
+        "title": "장기 투자를 선호한다면",
+        "broker": "신한투자증권",
+        "date": "26.08.13",
+        "pdf_url": ""
+      },
+      {
+        "title": "다른 선택지가 애매할 때 부각되는 펀더멘털",
+        "broker": "iM증권",
+        "date": "26.08.13",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/61/20260813_company_710906000.pdf"
+      },
+      {
+        "title": "2Q26 Re: 당연해진 실적 서프라이즈",
+        "broker": "키움증권",
+        "date": "26.08.13",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/39/20260813_company_421385000.pdf"
+      },
+      {
+        "title": "화재가 견인한 2분기 서프",
+        "broker": "대신증권",
+        "date": "26.08.14",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/15/20260814_company_539604000.pdf"
+      },
+      {
+        "title": "차별화된 성장세 지속",
+        "broker": "미래에셋증권",
+        "date": "26.08.14",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/56/20260814_company_385652000.pdf"
+      }
+    ],
+    "scores": {
+      "attention": 25,
+      "momentum": 15,
+      "technical": 25,
+      "fundamental": 5,
+      "total": 70
+    },
+    "code": "138040"
   },
   {
     "stock": "삼성전기",
@@ -736,6 +824,100 @@
     "code": "060250"
   },
   {
+    "stock": "테스",
+    "count": 2,
+    "reports": [
+      {
+        "title": "신규 수주 급증",
+        "broker": "SK증권",
+        "date": "26.08.14",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/64/20260814_company_159922000.pdf"
+      },
+      {
+        "title": "양호한 실적과 든든한 수주잔고",
+        "broker": "하나증권",
+        "date": "26.08.19",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/57/20260819_company_189634000.pdf"
+      }
+    ],
+    "scores": {
+      "attention": 15,
+      "momentum": 25,
+      "technical": 25,
+      "fundamental": 5,
+      "total": 70
+    },
+    "code": "095610"
+  },
+  {
+    "stock": "한국콜마",
+    "count": 9,
+    "reports": [
+      {
+        "title": "선케어 글로벌 1위를 향해!",
+        "broker": "교보증권",
+        "date": "26.08.13",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/62/20260813_company_1518000.pdf"
+      },
+      {
+        "title": "하반기는 더 크다",
+        "broker": "하나증권",
+        "date": "26.08.13",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/57/20260813_company_772458000.pdf"
+      },
+      {
+        "title": "창사 이래 최대 실적, 남은 건 CAPA뿐",
+        "broker": "유안타증권",
+        "date": "26.08.13",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/18/20260813_company_742547000.pdf"
+      },
+      {
+        "title": "ODM 대장주다운 실적",
+        "broker": "SK증권",
+        "date": "26.08.13",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/64/20260813_company_458166000.pdf"
+      },
+      {
+        "title": "2Q26 Review: 분기 영업이익 1,000억 돌파",
+        "broker": "유진투자증권",
+        "date": "26.08.13",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/63/20260813_company_103184000.pdf"
+      },
+      {
+        "title": "3Q26은 더 좋대요!",
+        "broker": "신한투자증권",
+        "date": "26.08.13",
+        "pdf_url": ""
+      },
+      {
+        "title": "강력한 기초 체력",
+        "broker": "IBK투자증권",
+        "date": "26.08.13",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/40/20260813_company_964577000.pdf"
+      },
+      {
+        "title": "달라진 체력, 달라진 실적",
+        "broker": "한화투자증권",
+        "date": "26.08.12",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/16/20260812_company_120998000.pdf"
+      },
+      {
+        "title": "업황 강세에 글로벌 MNC 모멘텀까지",
+        "broker": "SK증권",
+        "date": "26.09.07",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/64/20260907_company_598699000.pdf"
+      }
+    ],
+    "scores": {
+      "attention": 25,
+      "momentum": 25,
+      "technical": 10,
+      "fundamental": 5,
+      "total": 65
+    },
+    "code": "161890"
+  },
+  {
     "stock": "SK텔레콤",
     "count": 5,
     "reports": [
@@ -880,6 +1062,38 @@
       "total": 65
     },
     "code": "090460"
+  },
+  {
+    "stock": "한화에어로스페이스",
+    "count": 3,
+    "reports": [
+      {
+        "title": "NDR 후기: 상반기보다 하반기, 3분기보다 4분..",
+        "broker": "하나증권",
+        "date": "26.08.10",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/57/20260810_company_141836000.pdf"
+      },
+      {
+        "title": "K9MH의 미국 진출, 단일 수주 이상의 의미",
+        "broker": "DS투자증권",
+        "date": "26.08.24",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/66/20260824_company_957228000.pdf"
+      },
+      {
+        "title": "스페인 사업까지 수주, 강화되는 현지화 경쟁..",
+        "broker": "한국투자증권",
+        "date": "26.09.01",
+        "pdf_url": ""
+      }
+    ],
+    "scores": {
+      "attention": 20,
+      "momentum": 25,
+      "technical": 15,
+      "fundamental": 5,
+      "total": 65
+    },
+    "code": "012450"
   },
   {
     "stock": "비에이치아이",
@@ -1098,100 +1312,6 @@
     "code": "139480"
   },
   {
-    "stock": "미래에셋증권",
-    "count": 6,
-    "reports": [
-      {
-        "title": "2Q26 Review: 2026년 수익구조 고도화의 시작",
-        "broker": "교보증권",
-        "date": "26.08.13",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/62/20260813_company_763260000.pdf"
-      },
-      {
-        "title": "2026년 2분기 컨퍼런스 콜 요약",
-        "broker": "하나증권",
-        "date": "26.08.13",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/57/20260813_company_268654000.pdf"
-      },
-      {
-        "title": "우주에 묻혀버린 양호한 실적",
-        "broker": "유안타증권",
-        "date": "26.08.13",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/18/20260813_company_663165000.pdf"
-      },
-      {
-        "title": "2Q26 Re: 단기 실적 변동성과 장기 확고한 방..",
-        "broker": "키움증권",
-        "date": "26.08.13",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/39/20260813_company_368776000.pdf"
-      },
-      {
-        "title": "사상 최대 실적",
-        "broker": "신한투자증권",
-        "date": "26.08.13",
-        "pdf_url": ""
-      },
-      {
-        "title": "2Q26 Review: 역대급 실적. 하반기 변동성 관..",
-        "broker": "SK증권",
-        "date": "26.08.13",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/64/20260813_company_264239000.pdf"
-      }
-    ],
-    "scores": {
-      "attention": 25,
-      "momentum": 15,
-      "technical": 15,
-      "fundamental": 5,
-      "total": 60
-    },
-    "code": "006800"
-  },
-  {
-    "stock": "메리츠금융지주",
-    "count": 5,
-    "reports": [
-      {
-        "title": "장기 투자를 선호한다면",
-        "broker": "신한투자증권",
-        "date": "26.08.13",
-        "pdf_url": ""
-      },
-      {
-        "title": "다른 선택지가 애매할 때 부각되는 펀더멘털",
-        "broker": "iM증권",
-        "date": "26.08.13",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/61/20260813_company_710906000.pdf"
-      },
-      {
-        "title": "2Q26 Re: 당연해진 실적 서프라이즈",
-        "broker": "키움증권",
-        "date": "26.08.13",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/39/20260813_company_421385000.pdf"
-      },
-      {
-        "title": "화재가 견인한 2분기 서프",
-        "broker": "대신증권",
-        "date": "26.08.14",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/15/20260814_company_539604000.pdf"
-      },
-      {
-        "title": "차별화된 성장세 지속",
-        "broker": "미래에셋증권",
-        "date": "26.08.14",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/56/20260814_company_385652000.pdf"
-      }
-    ],
-    "scores": {
-      "attention": 25,
-      "momentum": 15,
-      "technical": 15,
-      "fundamental": 5,
-      "total": 60
-    },
-    "code": "138040"
-  },
-  {
     "stock": "금호석유화학",
     "count": 5,
     "reports": [
@@ -1318,6 +1438,44 @@
     "code": "251970"
   },
   {
+    "stock": "SK",
+    "count": 4,
+    "reports": [
+      {
+        "title": "2Q26 Review: AI DC로 향하는 SK",
+        "broker": "한화투자증권",
+        "date": "26.08.18",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/16/20260818_company_254605000.pdf"
+      },
+      {
+        "title": "하이닉스가 끌고 이노베이션이 민다",
+        "broker": "하나증권",
+        "date": "26.08.18",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/57/20260818_company_633579000.pdf"
+      },
+      {
+        "title": "아직 시작도 안했다",
+        "broker": "유안타증권",
+        "date": "26.08.21",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/18/20260821_company_49560000.pdf"
+      },
+      {
+        "title": "실적개선과 주주환원에 대한 재평가",
+        "broker": "SK증권",
+        "date": "26.08.31",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/64/20260831_company_248021000.pdf"
+      }
+    ],
+    "scores": {
+      "attention": 20,
+      "momentum": 10,
+      "technical": 25,
+      "fundamental": 5,
+      "total": 60
+    },
+    "code": "034730"
+  },
+  {
     "stock": "NHN",
     "count": 3,
     "reports": [
@@ -1376,30 +1534,30 @@
     "code": "003160"
   },
   {
-    "stock": "테스",
+    "stock": "GST",
     "count": 2,
     "reports": [
       {
-        "title": "신규 수주 급증",
-        "broker": "SK증권",
-        "date": "26.08.14",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/64/20260814_company_159922000.pdf"
+        "title": "10여년 만에 족쇄를 풀다",
+        "broker": "IBK투자증권",
+        "date": "26.08.07",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/40/20260810_company_444207000.pdf"
       },
       {
-        "title": "양호한 실적과 든든한 수주잔고",
-        "broker": "하나증권",
-        "date": "26.08.19",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/57/20260819_company_189634000.pdf"
+        "title": "반도체 투자 확대로 사상 최대 실적 및 칠러 ..",
+        "broker": "iM증권",
+        "date": "26.09.07",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/61/20260907_company_544387000.pdf"
       }
     ],
     "scores": {
       "attention": 15,
-      "momentum": 25,
-      "technical": 15,
+      "momentum": 15,
+      "technical": 25,
       "fundamental": 5,
       "total": 60
     },
-    "code": "095610"
+    "code": "083450"
   },
   {
     "stock": "카카오",
@@ -1648,130 +1806,6 @@
     "code": "035420"
   },
   {
-    "stock": "한국금융지주",
-    "count": 8,
-    "reports": [
-      {
-        "title": "2Q26 Re: 국내 증시 호조에 기반한 실적 서프..",
-        "broker": "키움증권",
-        "date": "26.08.11",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/39/20260811_company_909105000.pdf"
-      },
-      {
-        "title": "2Q26 Reivew: 증권 실적 호조 및 계열사 손익..",
-        "broker": "교보증권",
-        "date": "26.08.07",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/62/20260807_company_580524000.pdf"
-      },
-      {
-        "title": "2Q26 Re - 업황 둔화 우려는 충분히 반영된 ..",
-        "broker": "하나증권",
-        "date": "26.08.07",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/57/20260807_company_609680000.pdf"
-      },
-      {
-        "title": "펀더로 압도해버림",
-        "broker": "대신증권",
-        "date": "26.08.07",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/15/20260807_company_72733000.pdf"
-      },
-      {
-        "title": "업황은 같은데 보법이 다르네",
-        "broker": "신한투자증권",
-        "date": "26.08.07",
-        "pdf_url": ""
-      },
-      {
-        "title": "거래대금은 거들 뿐",
-        "broker": "iM증권",
-        "date": "26.08.07",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/61/20260807_company_166057000.pdf"
-      },
-      {
-        "title": "2Q26 Review: 1조 야르~",
-        "broker": "SK증권",
-        "date": "26.08.07",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/64/20260807_company_389215000.pdf"
-      },
-      {
-        "title": "KDB생명 인수 우선협상대상자 선정",
-        "broker": "신한투자증권",
-        "date": "26.08.14",
-        "pdf_url": ""
-      }
-    ],
-    "scores": {
-      "attention": 25,
-      "momentum": 25,
-      "technical": 0,
-      "fundamental": 5,
-      "total": 55
-    },
-    "code": "071050"
-  },
-  {
-    "stock": "LIG디펜스앤에어로스페이스",
-    "count": 8,
-    "reports": [
-      {
-        "title": "2Q26 Review: 고성장에 변함은 없습니다",
-        "broker": "대신증권",
-        "date": "26.08.10",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/15/20260810_company_653831000.pdf"
-      },
-      {
-        "title": "단기 실적보다 캐파 증설이 함의하는 바에 주..",
-        "broker": "SK증권",
-        "date": "26.08.10",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/64/20260810_company_570346000.pdf"
-      },
-      {
-        "title": "소나기에 연연하지 말고 불어오는 동남풍을 ..",
-        "broker": "DS투자증권",
-        "date": "26.08.07",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/66/20260807_company_321552000.pdf"
-      },
-      {
-        "title": "2Q26 Re: 천궁-II 수요 폭발 중",
-        "broker": "유안타증권",
-        "date": "26.08.07",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/18/20260807_company_111922000.pdf"
-      },
-      {
-        "title": "실적과 수주, 길게 보면 폭발적 성장",
-        "broker": "유진투자증권",
-        "date": "26.08.07",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/63/20260807_company_587851000.pdf"
-      },
-      {
-        "title": "실적보다 수주, 커지는 수요",
-        "broker": "신한투자증권",
-        "date": "26.08.07",
-        "pdf_url": ""
-      },
-      {
-        "title": "실망할 때가 아닐텐데요",
-        "broker": "iM증권",
-        "date": "26.08.07",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/61/20260807_company_826905000.pdf"
-      },
-      {
-        "title": "높은 수주 가시성과 증설이 이끌 성장",
-        "broker": "키움증권",
-        "date": "26.08.07",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/39/20260807_company_76438000.pdf"
-      }
-    ],
-    "scores": {
-      "attention": 25,
-      "momentum": 25,
-      "technical": 0,
-      "fundamental": 5,
-      "total": 55
-    },
-    "code": "079550"
-  },
-  {
     "stock": "삼성생명",
     "count": 8,
     "reports": [
@@ -1834,6 +1868,118 @@
     "code": "032830"
   },
   {
+    "stock": "클래시스",
+    "count": 7,
+    "reports": [
+      {
+        "title": "2Q26 Review; 잠시 숨고르기",
+        "broker": "교보증권",
+        "date": "26.08.13",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/62/20260813_company_254519000.pdf"
+      },
+      {
+        "title": "2Q26P Review: 21분기 연속 매출 성장 성공",
+        "broker": "유진투자증권",
+        "date": "26.08.13",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/63/20260813_company_38774000.pdf"
+      },
+      {
+        "title": "가이던스 하향 조정과 함께 먼 길 가는 중",
+        "broker": "키움증권",
+        "date": "26.08.13",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/39/20260813_company_571883000.pdf"
+      },
+      {
+        "title": "외형은 레벨업, 수익성은 로딩 중",
+        "broker": "대신증권",
+        "date": "26.08.14",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/15/20260814_company_934974000.pdf"
+      },
+      {
+        "title": "브라질 정상화가 관건",
+        "broker": "미래에셋증권",
+        "date": "26.08.14",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/56/20260814_company_401931000.pdf"
+      },
+      {
+        "title": "실적 컨센서스 하회, 가이던스 하향 조정",
+        "broker": "유안타증권",
+        "date": "26.08.18",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/18/20260818_company_845731000.pdf"
+      },
+      {
+        "title": "NDR 후기: 눈높이 하향 반영 완료",
+        "broker": "신한투자증권",
+        "date": "26.08.28",
+        "pdf_url": ""
+      }
+    ],
+    "scores": {
+      "attention": 25,
+      "momentum": 0,
+      "technical": 25,
+      "fundamental": 5,
+      "total": 55
+    },
+    "code": "214150"
+  },
+  {
+    "stock": "삼성화재",
+    "count": 7,
+    "reports": [
+      {
+        "title": "2Q26 Review: 보험손익 및 투자손익 개선세 ..",
+        "broker": "교보증권",
+        "date": "26.08.14",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/62/20260814_company_988861000.pdf"
+      },
+      {
+        "title": "2Q26 Re - 하반기에도 이어질 배당 모멘텀",
+        "broker": "하나증권",
+        "date": "26.08.14",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/57/20260814_company_471996000.pdf"
+      },
+      {
+        "title": "오랫동안 기다리던 지표 개선 흐름 확인!",
+        "broker": "대신증권",
+        "date": "26.08.14",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/15/20260814_company_63892000.pdf"
+      },
+      {
+        "title": "전자가 채워줄 곳간",
+        "broker": "신한투자증권",
+        "date": "26.08.14",
+        "pdf_url": ""
+      },
+      {
+        "title": "안정적 실적이지만 관건은 자본 정책",
+        "broker": "iM증권",
+        "date": "26.08.14",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/61/20260814_company_882459000.pdf"
+      },
+      {
+        "title": "2Q26 Re: 견조한 본업 실적에 지분법손익도 ..",
+        "broker": "키움증권",
+        "date": "26.08.14",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/39/20260814_company_319458000.pdf"
+      },
+      {
+        "title": "신계약 CSM YoY 14% 감소",
+        "broker": "미래에셋증권",
+        "date": "26.08.14",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/56/20260814_company_763265000.pdf"
+      }
+    ],
+    "scores": {
+      "attention": 25,
+      "momentum": 0,
+      "technical": 25,
+      "fundamental": 5,
+      "total": 55
+    },
+    "code": "000810"
+  },
+  {
     "stock": "LS",
     "count": 7,
     "reports": [
@@ -1888,6 +2034,62 @@
       "total": 55
     },
     "code": "006260"
+  },
+  {
+    "stock": "현대차",
+    "count": 7,
+    "reports": [
+      {
+        "title": "2026 CID - 권역별 현지화와 사업 효율화에 ..",
+        "broker": "한화투자증권",
+        "date": "26.08.27",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/16/20260827_company_236315000.pdf"
+      },
+      {
+        "title": "2026년 CEO Investor Day 핵심내용",
+        "broker": "하나증권",
+        "date": "26.08.27",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/57/20260827_company_79656000.pdf"
+      },
+      {
+        "title": "26년 CID, 25년 대비 주요 변화 내용",
+        "broker": "미래에셋증권",
+        "date": "26.08.27",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/56/20260827_company_715999000.pdf"
+      },
+      {
+        "title": "CID 2026 Review: 자동차라는 본질에 집중",
+        "broker": "iM증권",
+        "date": "26.08.27",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/61/20260827_company_286526000.pdf"
+      },
+      {
+        "title": "2026년 CID 리뷰 & QnA 요약",
+        "broker": "대신증권",
+        "date": "26.08.27",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/15/20260827_company_599502000.pdf"
+      },
+      {
+        "title": "2026 CEO Investor Day Takeaways",
+        "broker": "키움증권",
+        "date": "26.08.27",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/39/20260827_company_837946000.pdf"
+      },
+      {
+        "title": "CID 2026: It’s a great time to be at Hyun..",
+        "broker": "현대차증권",
+        "date": "26.08.28",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/38/20260828_company_14166000.pdf"
+      }
+    ],
+    "scores": {
+      "attention": 25,
+      "momentum": 0,
+      "technical": 25,
+      "fundamental": 5,
+      "total": 55
+    },
+    "code": "005380"
   },
   {
     "stock": "SK하이닉스",
@@ -2178,6 +2380,50 @@
     "code": "161390"
   },
   {
+    "stock": "CJ ENM",
+    "count": 5,
+    "reports": [
+      {
+        "title": "티빙이 바꾼 손익의 무게",
+        "broker": "삼성증권",
+        "date": "26.08.12",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/78/20260812_company_621518000.pdf"
+      },
+      {
+        "title": "눈 앞에 다가온 TV광고 반등 가능성",
+        "broker": "하나증권",
+        "date": "26.08.07",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/57/20260807_company_441912000.pdf"
+      },
+      {
+        "title": "티빙. 아픈 손가락 아닙니다.",
+        "broker": "대신증권",
+        "date": "26.08.07",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/15/20260807_company_116168000.pdf"
+      },
+      {
+        "title": "할 수 있다는 자신감 증명",
+        "broker": "유진투자증권",
+        "date": "26.08.07",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/63/20260807_company_593163000.pdf"
+      },
+      {
+        "title": "드디어 티빙 첫 흑자, 다음은 광고 반등",
+        "broker": "키움증권",
+        "date": "26.08.07",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/39/20260807_company_35668000.pdf"
+      }
+    ],
+    "scores": {
+      "attention": 25,
+      "momentum": 15,
+      "technical": 10,
+      "fundamental": 5,
+      "total": 55
+    },
+    "code": "035760"
+  },
+  {
     "stock": "롯데에너지머티리얼즈",
     "count": 5,
     "reports": [
@@ -2220,6 +2466,50 @@
       "total": 55
     },
     "code": "020150"
+  },
+  {
+    "stock": "HMM",
+    "count": 5,
+    "reports": [
+      {
+        "title": "2Q26 Re: 글로벌 정세가 불안정하면 물류는 ..",
+        "broker": "하나증권",
+        "date": "26.08.14",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/57/20260814_company_798328000.pdf"
+      },
+      {
+        "title": "운임 상승으로 3Q 이익 증가 예상",
+        "broker": "iM증권",
+        "date": "26.08.14",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/61/20260814_company_145895000.pdf"
+      },
+      {
+        "title": "난리통 속 공존하는 위기와 기회",
+        "broker": "신한투자증권",
+        "date": "26.08.14",
+        "pdf_url": ""
+      },
+      {
+        "title": "운임 상승과 비용 증가의 줄다리기",
+        "broker": "미래에셋증권",
+        "date": "26.08.14",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/56/20260814_company_297256000.pdf"
+      },
+      {
+        "title": "지정학적 수혜는 지속된다",
+        "broker": "대신증권",
+        "date": "26.08.26",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/15/20260826_company_311626000.pdf"
+      }
+    ],
+    "scores": {
+      "attention": 25,
+      "momentum": 0,
+      "technical": 25,
+      "fundamental": 5,
+      "total": 55
+    },
+    "code": "011200"
   },
   {
     "stock": "서부T&D",
@@ -2286,6 +2576,58 @@
     "code": "000720"
   },
   {
+    "stock": "GS건설",
+    "count": 2,
+    "reports": [
+      {
+        "title": "GS이니마의 빈자리를 채워갈 동해 AIDC",
+        "broker": "유진투자증권",
+        "date": "26.08.13",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/63/20260813_company_924231000.pdf"
+      },
+      {
+        "title": "삼박자를 갖춘 건설주",
+        "broker": "대신증권",
+        "date": "26.08.28",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/15/20260828_company_323483000.pdf"
+      }
+    ],
+    "scores": {
+      "attention": 15,
+      "momentum": 10,
+      "technical": 25,
+      "fundamental": 5,
+      "total": 55
+    },
+    "code": "006360"
+  },
+  {
+    "stock": "해성디에스",
+    "count": 2,
+    "reports": [
+      {
+        "title": "AI 데이터센터가 놓은 성장 카드",
+        "broker": "유안타증권",
+        "date": "26.08.11",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/18/20260811_company_444884000.pdf"
+      },
+      {
+        "title": "반등이 보인다",
+        "broker": "신한투자증권",
+        "date": "26.08.11",
+        "pdf_url": ""
+      }
+    ],
+    "scores": {
+      "attention": 15,
+      "momentum": 10,
+      "technical": 25,
+      "fundamental": 5,
+      "total": 55
+    },
+    "code": "195870"
+  },
+  {
     "stock": "한라캐스트",
     "count": 2,
     "reports": [
@@ -2310,6 +2652,32 @@
       "total": 55
     },
     "code": "125490"
+  },
+  {
+    "stock": "SK네트웍스",
+    "count": 2,
+    "reports": [
+      {
+        "title": "독파모 2차 발표에 관심",
+        "broker": "하나증권",
+        "date": "26.08.18",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/57/20260818_company_868550000.pdf"
+      },
+      {
+        "title": "AI 투자 성과가 이끄는 주가 재평가",
+        "broker": "신한투자증권",
+        "date": "26.08.18",
+        "pdf_url": ""
+      }
+    ],
+    "scores": {
+      "attention": 15,
+      "momentum": 10,
+      "technical": 25,
+      "fundamental": 5,
+      "total": 55
+    },
+    "code": "001740"
   },
   {
     "stock": "AJ네트웍스",
@@ -2396,6 +2764,26 @@
       "total": 55
     },
     "code": "170920"
+  },
+  {
+    "stock": "휴메딕스",
+    "count": 1,
+    "reports": [
+      {
+        "title": "리투오 성장 및 필러 회복으로 사상 최대 실..",
+        "broker": "iM증권",
+        "date": "26.08.18",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/61/20260818_company_909209000.pdf"
+      }
+    ],
+    "scores": {
+      "attention": 10,
+      "momentum": 15,
+      "technical": 25,
+      "fundamental": 5,
+      "total": 55
+    },
+    "code": "200670"
   },
   {
     "stock": "오이솔루션",
@@ -2520,42 +2908,42 @@
     "code": "192080"
   },
   {
-    "stock": "삼성바이오로직스",
+    "stock": "삼성전자",
     "count": 4,
     "reports": [
       {
-        "title": "유상증자, 기존 주주 가치 희석 제한적",
-        "broker": "DS투자증권",
-        "date": "26.08.31",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/66/20260831_company_457219000.pdf"
+        "title": "비중확대의 적기",
+        "broker": "미래에셋증권",
+        "date": "26.08.11",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/56/20260811_company_224552000.pdf"
       },
       {
-        "title": "큰 성장을 위해서는 과감한 투자가 필요하다",
-        "broker": "하나증권",
-        "date": "26.08.31",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/57/20260831_company_73632000.pdf"
+        "title": "사방에서 울리는 낭보들",
+        "broker": "미래에셋증권",
+        "date": "26.08.14",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/56/20260814_company_333834000.pdf"
       },
       {
-        "title": "3조원 유상증자, 중장기 투자계획을 고려한 ..",
-        "broker": "대신증권",
-        "date": "26.08.31",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/15/20260831_company_999070000.pdf"
+        "title": "공포가 클수록 중심을 잡자",
+        "broker": "미래에셋증권",
+        "date": "26.08.26",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/56/20260826_company_822457000.pdf"
       },
       {
-        "title": "실탄 확보로 인수와 증설 본격화",
-        "broker": "키움증권",
-        "date": "26.08.31",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/39/20260831_company_191326000.pdf"
+        "title": "HBM으로 매크로 우려 극복",
+        "broker": "미래에셋증권",
+        "date": "26.09.07",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/56/20260907_company_868953000.pdf"
       }
     ],
     "scores": {
       "attention": 20,
-      "momentum": 0,
-      "technical": 25,
+      "momentum": 10,
+      "technical": 15,
       "fundamental": 5,
       "total": 50
     },
-    "code": "207940"
+    "code": "005930"
   },
   {
     "stock": "고려아연",
@@ -2590,38 +2978,6 @@
     "code": "010130"
   },
   {
-    "stock": "오리온",
-    "count": 3,
-    "reports": [
-      {
-        "title": "견조한 성장 흐름",
-        "broker": "한화투자증권",
-        "date": "26.08.11",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/16/20260811_company_368805000.pdf"
-      },
-      {
-        "title": "경쟁 심화, 원가 부담은 아쉽지만 러시아는 ..",
-        "broker": "교보증권",
-        "date": "26.08.11",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/62/20260811_company_986263000.pdf"
-      },
-      {
-        "title": "전 지역 성장으로 증명하다",
-        "broker": "신한투자증권",
-        "date": "26.08.11",
-        "pdf_url": ""
-      }
-    ],
-    "scores": {
-      "attention": 20,
-      "momentum": 0,
-      "technical": 25,
-      "fundamental": 5,
-      "total": 50
-    },
-    "code": "271560"
-  },
-  {
     "stock": "헥토이노베이션",
     "count": 3,
     "reports": [
@@ -2654,36 +3010,36 @@
     "code": "214180"
   },
   {
-    "stock": "한화에어로스페이스",
+    "stock": "코오롱인더",
     "count": 3,
     "reports": [
       {
-        "title": "NDR 후기: 상반기보다 하반기, 3분기보다 4분..",
+        "title": "하반기 mPPO와 CPI 필름이 온다",
         "broker": "하나증권",
         "date": "26.08.10",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/57/20260810_company_141836000.pdf"
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/57/20260810_company_491290000.pdf"
       },
       {
-        "title": "K9MH의 미국 진출, 단일 수주 이상의 의미",
-        "broker": "DS투자증권",
-        "date": "26.08.24",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/66/20260824_company_957228000.pdf"
-      },
-      {
-        "title": "스페인 사업까지 수주, 강화되는 현지화 경쟁..",
-        "broker": "한국투자증권",
-        "date": "26.09.01",
+        "title": "화학인데, AI와 폴더블까지",
+        "broker": "신한투자증권",
+        "date": "26.08.10",
         "pdf_url": ""
+      },
+      {
+        "title": "다시 10만원에 도전할 것이다!",
+        "broker": "유안타증권",
+        "date": "26.08.18",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/18/20260818_company_9996000.pdf"
       }
     ],
     "scores": {
       "attention": 20,
-      "momentum": 25,
-      "technical": 0,
+      "momentum": 10,
+      "technical": 15,
       "fundamental": 5,
       "total": 50
     },
-    "code": "012450"
+    "code": "120110"
   },
   {
     "stock": "씨어스",
@@ -2834,6 +3190,32 @@
     "code": "064760"
   },
   {
+    "stock": "한국토지신탁",
+    "count": 2,
+    "reports": [
+      {
+        "title": "두드러지는 도시정비 수주",
+        "broker": "한화투자증권",
+        "date": "26.09.01",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/16/20260901_company_246585000.pdf"
+      },
+      {
+        "title": "상반기 보다 나을 하반기를 기대",
+        "broker": "신한투자증권",
+        "date": "26.09.02",
+        "pdf_url": ""
+      }
+    ],
+    "scores": {
+      "attention": 15,
+      "momentum": 15,
+      "technical": 15,
+      "fundamental": 5,
+      "total": 50
+    },
+    "code": "034830"
+  },
+  {
     "stock": "삼성에스디에스",
     "count": 1,
     "reports": [
@@ -2974,6 +3356,26 @@
     "code": "049070"
   },
   {
+    "stock": "사피엔반도체",
+    "count": 1,
+    "reports": [
+      {
+        "title": "2Q26 Review: AI 탑재 AR Glass 출시 경쟁 수..",
+        "broker": "유진투자증권",
+        "date": "26.08.24",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/63/20260824_company_563717000.pdf"
+      }
+    ],
+    "scores": {
+      "attention": 10,
+      "momentum": 10,
+      "technical": 25,
+      "fundamental": 5,
+      "total": 50
+    },
+    "code": "452430"
+  },
+  {
     "stock": "매드업",
     "count": 1,
     "reports": [
@@ -3012,6 +3414,26 @@
       "total": 50
     },
     "code": "067010"
+  },
+  {
+    "stock": "승일",
+    "count": 1,
+    "reports": [
+      {
+        "title": "[AI] 에어졸관·일반관을 OEM 생산하는 제관..",
+        "broker": "한국IR협의회",
+        "date": "26.09.04",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/74/20260904_company_777963000.pdf"
+      }
+    ],
+    "scores": {
+      "attention": 10,
+      "momentum": 10,
+      "technical": 25,
+      "fundamental": 5,
+      "total": 50
+    },
+    "code": "049830"
   },
   {
     "stock": "알피바이오",
@@ -3114,6 +3536,68 @@
     "code": "452450"
   },
   {
+    "stock": "신세계",
+    "count": 8,
+    "reports": [
+      {
+        "title": "2Q26 Review: 지속되는 성장, 확대되는 수익..",
+        "broker": "교보증권",
+        "date": "26.08.12",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/62/20260812_company_206306000.pdf"
+      },
+      {
+        "title": "2Q26 Review : 길게 보면, 아무 일도 아닐 것",
+        "broker": "한화투자증권",
+        "date": "26.08.12",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/16/20260812_company_768812000.pdf"
+      },
+      {
+        "title": "잠깐 쉬어가는 시기",
+        "broker": "하나증권",
+        "date": "26.08.12",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/57/20260812_company_748780000.pdf"
+      },
+      {
+        "title": "모든 사업부가 그냥 다 좋다",
+        "broker": "대신증권",
+        "date": "26.08.12",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/15/20260812_company_925697000.pdf"
+      },
+      {
+        "title": "2Q26 Review: 나쁜건 투자 심리 뿐",
+        "broker": "유진투자증권",
+        "date": "26.08.12",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/63/20260812_company_630727000.pdf"
+      },
+      {
+        "title": "백화점 성장세는 여전히 압도적",
+        "broker": "키움증권",
+        "date": "26.08.12",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/39/20260812_company_295947000.pdf"
+      },
+      {
+        "title": "백화점 최후의 보루",
+        "broker": "신한투자증권",
+        "date": "26.08.12",
+        "pdf_url": ""
+      },
+      {
+        "title": "2분기 실적 미스는 없었다.",
+        "broker": "IBK투자증권",
+        "date": "26.08.12",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/40/20260812_company_136249000.pdf"
+      }
+    ],
+    "scores": {
+      "attention": 25,
+      "momentum": 0,
+      "technical": 15,
+      "fundamental": 5,
+      "total": 45
+    },
+    "code": "004170"
+  },
+  {
     "stock": "GS리테일",
     "count": 8,
     "reports": [
@@ -3176,172 +3660,66 @@
     "code": "007070"
   },
   {
-    "stock": "클래시스",
-    "count": 7,
+    "stock": "BGF리테일",
+    "count": 8,
     "reports": [
       {
-        "title": "2Q26 Review; 잠시 숨고르기",
-        "broker": "교보증권",
-        "date": "26.08.13",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/62/20260813_company_254519000.pdf"
+        "title": "매출 성장과 영업 레버리지 효과 동시 경험 ..",
+        "broker": "삼성증권",
+        "date": "26.08.12",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/78/20260812_company_383198000.pdf"
       },
       {
-        "title": "2Q26P Review: 21분기 연속 매출 성장 성공",
+        "title": "2Q26 Review: 일회성 비용에도 역대 최대 실..",
         "broker": "유진투자증권",
-        "date": "26.08.13",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/63/20260813_company_38774000.pdf"
+        "date": "26.08.11",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/63/20260811_company_429021000.pdf"
       },
       {
-        "title": "가이던스 하향 조정과 함께 먼 길 가는 중",
-        "broker": "키움증권",
-        "date": "26.08.13",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/39/20260813_company_571883000.pdf"
-      },
-      {
-        "title": "외형은 레벨업, 수익성은 로딩 중",
-        "broker": "대신증권",
-        "date": "26.08.14",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/15/20260814_company_934974000.pdf"
-      },
-      {
-        "title": "브라질 정상화가 관건",
-        "broker": "미래에셋증권",
-        "date": "26.08.14",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/56/20260814_company_401931000.pdf"
-      },
-      {
-        "title": "실적 컨센서스 하회, 가이던스 하향 조정",
-        "broker": "유안타증권",
-        "date": "26.08.18",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/18/20260818_company_845731000.pdf"
-      },
-      {
-        "title": "NDR 후기: 눈높이 하향 반영 완료",
-        "broker": "신한투자증권",
-        "date": "26.08.28",
-        "pdf_url": ""
-      }
-    ],
-    "scores": {
-      "attention": 25,
-      "momentum": 0,
-      "technical": 15,
-      "fundamental": 5,
-      "total": 45
-    },
-    "code": "214150"
-  },
-  {
-    "stock": "삼성화재",
-    "count": 7,
-    "reports": [
-      {
-        "title": "2Q26 Review: 보험손익 및 투자손익 개선세 ..",
-        "broker": "교보증권",
-        "date": "26.08.14",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/62/20260814_company_988861000.pdf"
-      },
-      {
-        "title": "2Q26 Re - 하반기에도 이어질 배당 모멘텀",
-        "broker": "하나증권",
-        "date": "26.08.14",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/57/20260814_company_471996000.pdf"
-      },
-      {
-        "title": "오랫동안 기다리던 지표 개선 흐름 확인!",
-        "broker": "대신증권",
-        "date": "26.08.14",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/15/20260814_company_63892000.pdf"
-      },
-      {
-        "title": "전자가 채워줄 곳간",
-        "broker": "신한투자증권",
-        "date": "26.08.14",
-        "pdf_url": ""
-      },
-      {
-        "title": "안정적 실적이지만 관건은 자본 정책",
-        "broker": "iM증권",
-        "date": "26.08.14",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/61/20260814_company_882459000.pdf"
-      },
-      {
-        "title": "2Q26 Re: 견조한 본업 실적에 지분법손익도 ..",
-        "broker": "키움증권",
-        "date": "26.08.14",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/39/20260814_company_319458000.pdf"
-      },
-      {
-        "title": "신계약 CSM YoY 14% 감소",
-        "broker": "미래에셋증권",
-        "date": "26.08.14",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/56/20260814_company_763265000.pdf"
-      }
-    ],
-    "scores": {
-      "attention": 25,
-      "momentum": 0,
-      "technical": 15,
-      "fundamental": 5,
-      "total": 45
-    },
-    "code": "000810"
-  },
-  {
-    "stock": "현대차",
-    "count": 7,
-    "reports": [
-      {
-        "title": "2026 CID - 권역별 현지화와 사업 효율화에 ..",
+        "title": "2Q26 Review : 비운의 천재",
         "broker": "한화투자증권",
-        "date": "26.08.27",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/16/20260827_company_236315000.pdf"
+        "date": "26.08.07",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/16/20260807_company_215517000.pdf"
       },
       {
-        "title": "2026년 CEO Investor Day 핵심내용",
+        "title": "확대되는 외국인 인바운드 효과",
         "broker": "하나증권",
-        "date": "26.08.27",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/57/20260827_company_79656000.pdf"
+        "date": "26.08.07",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/57/20260807_company_205297000.pdf"
       },
       {
-        "title": "26년 CID, 25년 대비 주요 변화 내용",
-        "broker": "미래에셋증권",
-        "date": "26.08.27",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/56/20260827_company_715999000.pdf"
-      },
-      {
-        "title": "CID 2026 Review: 자동차라는 본질에 집중",
-        "broker": "iM증권",
-        "date": "26.08.27",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/61/20260827_company_286526000.pdf"
-      },
-      {
-        "title": "2026년 CID 리뷰 & QnA 요약",
+        "title": "극성수기가 길어지고 외국인 매출이 가파르게..",
         "broker": "대신증권",
-        "date": "26.08.27",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/15/20260827_company_599502000.pdf"
+        "date": "26.08.07",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/15/20260807_company_157983000.pdf"
       },
       {
-        "title": "2026 CEO Investor Day Takeaways",
+        "title": "좋다라고 밖에 표현할 수 없는 실적!",
+        "broker": "IBK투자증권",
+        "date": "26.08.07",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/40/20260807_company_107782000.pdf"
+      },
+      {
+        "title": "편의점으로 바통 터치",
+        "broker": "신한투자증권",
+        "date": "26.08.07",
+        "pdf_url": ""
+      },
+      {
+        "title": "2분기도 시장 기대치 상회",
         "broker": "키움증권",
-        "date": "26.08.27",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/39/20260827_company_837946000.pdf"
-      },
-      {
-        "title": "CID 2026: It’s a great time to be at Hyun..",
-        "broker": "현대차증권",
-        "date": "26.08.28",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/38/20260828_company_14166000.pdf"
+        "date": "26.08.07",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/39/20260807_company_790437000.pdf"
       }
     ],
     "scores": {
       "attention": 25,
-      "momentum": 0,
-      "technical": 15,
+      "momentum": 15,
+      "technical": 0,
       "fundamental": 5,
       "total": 45
     },
-    "code": "005380"
+    "code": "282330"
   },
   {
     "stock": "씨에스윈드",
@@ -3488,48 +3866,92 @@
     "code": "100090"
   },
   {
-    "stock": "CJ ENM",
+    "stock": "한국전력",
     "count": 5,
     "reports": [
       {
-        "title": "티빙이 바꾼 손익의 무게",
-        "broker": "삼성증권",
-        "date": "26.08.12",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/78/20260812_company_621518000.pdf"
-      },
-      {
-        "title": "눈 앞에 다가온 TV광고 반등 가능성",
+        "title": "특이사항 없이 부진했던 실적",
         "broker": "하나증권",
-        "date": "26.08.07",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/57/20260807_company_441912000.pdf"
+        "date": "26.08.13",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/57/20260813_company_408685000.pdf"
       },
       {
-        "title": "티빙. 아픈 손가락 아닙니다.",
-        "broker": "대신증권",
-        "date": "26.08.07",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/15/20260807_company_116168000.pdf"
-      },
-      {
-        "title": "할 수 있다는 자신감 증명",
+        "title": "원전의 빈자리, 믹스를 놓치다",
         "broker": "유진투자증권",
-        "date": "26.08.07",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/63/20260807_company_593163000.pdf"
+        "date": "26.08.13",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/63/20260813_company_112027000.pdf"
       },
       {
-        "title": "드디어 티빙 첫 흑자, 다음은 광고 반등",
+        "title": "원전의 빈자리가 느껴진 2Q26",
         "broker": "키움증권",
-        "date": "26.08.07",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/39/20260807_company_35668000.pdf"
+        "date": "26.08.13",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/39/20260813_company_915052000.pdf"
+      },
+      {
+        "title": "하반기 본격화될 비용 부담",
+        "broker": "iM증권",
+        "date": "26.08.13",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/61/20260813_company_597145000.pdf"
+      },
+      {
+        "title": "어려운 하반기를 앞두고 예상 밖의 부진",
+        "broker": "신한투자증권",
+        "date": "26.08.13",
+        "pdf_url": ""
       }
     ],
     "scores": {
       "attention": 25,
-      "momentum": 15,
-      "technical": 0,
+      "momentum": 0,
+      "technical": 15,
       "fundamental": 5,
       "total": 45
     },
-    "code": "035760"
+    "code": "015760"
+  },
+  {
+    "stock": "한국가스공사",
+    "count": 5,
+    "reports": [
+      {
+        "title": "2Q review- 우려를 불식시키는 호실적 달성",
+        "broker": "삼성증권",
+        "date": "26.08.12",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/78/20260812_company_35834000.pdf"
+      },
+      {
+        "title": "미수금 다시 증가 시작",
+        "broker": "유진투자증권",
+        "date": "26.08.11",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/63/20260811_company_889659000.pdf"
+      },
+      {
+        "title": "빠르게 나타난 자원개발 실적 개선",
+        "broker": "하나증권",
+        "date": "26.08.10",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/57/20260810_company_373428000.pdf"
+      },
+      {
+        "title": "해외 사업은 순항, 미수금은 숙제",
+        "broker": "신한투자증권",
+        "date": "26.08.10",
+        "pdf_url": ""
+      },
+      {
+        "title": "2Q26 Review: 호실적과 자원 개발 모멘텀",
+        "broker": "메리츠증권",
+        "date": "26.08.18",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/17/20260818_company_791597000.pdf"
+      }
+    ],
+    "scores": {
+      "attention": 25,
+      "momentum": 0,
+      "technical": 15,
+      "fundamental": 5,
+      "total": 45
+    },
+    "code": "036460"
   },
   {
     "stock": "심텍",
@@ -3620,70 +4042,6 @@
     "code": "483650"
   },
   {
-    "stock": "SK",
-    "count": 4,
-    "reports": [
-      {
-        "title": "2Q26 Review: AI DC로 향하는 SK",
-        "broker": "한화투자증권",
-        "date": "26.08.18",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/16/20260818_company_254605000.pdf"
-      },
-      {
-        "title": "하이닉스가 끌고 이노베이션이 민다",
-        "broker": "하나증권",
-        "date": "26.08.18",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/57/20260818_company_633579000.pdf"
-      },
-      {
-        "title": "아직 시작도 안했다",
-        "broker": "유안타증권",
-        "date": "26.08.21",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/18/20260821_company_49560000.pdf"
-      },
-      {
-        "title": "실적개선과 주주환원에 대한 재평가",
-        "broker": "SK증권",
-        "date": "26.08.31",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/64/20260831_company_248021000.pdf"
-      }
-    ],
-    "scores": {
-      "attention": 20,
-      "momentum": 10,
-      "technical": 10,
-      "fundamental": 5,
-      "total": 45
-    },
-    "code": "034730"
-  },
-  {
-    "stock": "GS건설",
-    "count": 2,
-    "reports": [
-      {
-        "title": "GS이니마의 빈자리를 채워갈 동해 AIDC",
-        "broker": "유진투자증권",
-        "date": "26.08.13",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/63/20260813_company_924231000.pdf"
-      },
-      {
-        "title": "삼박자를 갖춘 건설주",
-        "broker": "대신증권",
-        "date": "26.08.28",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/15/20260828_company_323483000.pdf"
-      }
-    ],
-    "scores": {
-      "attention": 15,
-      "momentum": 10,
-      "technical": 15,
-      "fundamental": 5,
-      "total": 45
-    },
-    "code": "006360"
-  },
-  {
     "stock": "한온시스템",
     "count": 2,
     "reports": [
@@ -3760,32 +4118,6 @@
       "total": 45
     },
     "code": "204270"
-  },
-  {
-    "stock": "해성디에스",
-    "count": 2,
-    "reports": [
-      {
-        "title": "AI 데이터센터가 놓은 성장 카드",
-        "broker": "유안타증권",
-        "date": "26.08.11",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/18/20260811_company_444884000.pdf"
-      },
-      {
-        "title": "반등이 보인다",
-        "broker": "신한투자증권",
-        "date": "26.08.11",
-        "pdf_url": ""
-      }
-    ],
-    "scores": {
-      "attention": 15,
-      "momentum": 10,
-      "technical": 15,
-      "fundamental": 5,
-      "total": 45
-    },
-    "code": "195870"
   },
   {
     "stock": "SAMG엔터",
@@ -3866,30 +4198,30 @@
     "code": "005180"
   },
   {
-    "stock": "SK네트웍스",
+    "stock": "피에스케이홀딩스",
     "count": 2,
     "reports": [
       {
-        "title": "독파모 2차 발표에 관심",
-        "broker": "하나증권",
-        "date": "26.08.18",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/57/20260818_company_868550000.pdf"
-      },
-      {
-        "title": "AI 투자 성과가 이끄는 주가 재평가",
+        "title": "하반기 실적 쏠림 심화",
         "broker": "신한투자증권",
         "date": "26.08.18",
         "pdf_url": ""
+      },
+      {
+        "title": "홀딩스의 시간이 온다",
+        "broker": "DS투자증권",
+        "date": "26.09.07",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/66/20260907_company_169484000.pdf"
       }
     ],
     "scores": {
       "attention": 15,
-      "momentum": 10,
-      "technical": 15,
+      "momentum": 0,
+      "technical": 25,
       "fundamental": 5,
       "total": 45
     },
-    "code": "001740"
+    "code": "031980"
   },
   {
     "stock": "SJG세종",
@@ -4284,50 +4616,6 @@
     "code": "326030"
   },
   {
-    "stock": "HMM",
-    "count": 5,
-    "reports": [
-      {
-        "title": "2Q26 Re: 글로벌 정세가 불안정하면 물류는 ..",
-        "broker": "하나증권",
-        "date": "26.08.14",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/57/20260814_company_798328000.pdf"
-      },
-      {
-        "title": "운임 상승으로 3Q 이익 증가 예상",
-        "broker": "iM증권",
-        "date": "26.08.14",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/61/20260814_company_145895000.pdf"
-      },
-      {
-        "title": "난리통 속 공존하는 위기와 기회",
-        "broker": "신한투자증권",
-        "date": "26.08.14",
-        "pdf_url": ""
-      },
-      {
-        "title": "운임 상승과 비용 증가의 줄다리기",
-        "broker": "미래에셋증권",
-        "date": "26.08.14",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/56/20260814_company_297256000.pdf"
-      },
-      {
-        "title": "지정학적 수혜는 지속된다",
-        "broker": "대신증권",
-        "date": "26.08.26",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/15/20260826_company_311626000.pdf"
-      }
-    ],
-    "scores": {
-      "attention": 25,
-      "momentum": 0,
-      "technical": 10,
-      "fundamental": 5,
-      "total": 40
-    },
-    "code": "011200"
-  },
-  {
     "stock": "한화생명",
     "count": 4,
     "reports": [
@@ -4404,44 +4692,6 @@
     "code": "078340"
   },
   {
-    "stock": "시프트업",
-    "count": 4,
-    "reports": [
-      {
-        "title": "중장기 관점에서의 접근이 필요",
-        "broker": "미래에셋증권",
-        "date": "26.08.12",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/56/20260812_company_619416000.pdf"
-      },
-      {
-        "title": "하반기에도 보여줄 견고함과 신선함",
-        "broker": "신한투자증권",
-        "date": "26.08.12",
-        "pdf_url": ""
-      },
-      {
-        "title": "멀티 IP 기반 레벨업",
-        "broker": "키움증권",
-        "date": "26.08.18",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/39/20260818_company_11028000.pdf"
-      },
-      {
-        "title": "캡콤 지향점을 위한 길",
-        "broker": "키움증권",
-        "date": "26.08.25",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/39/20260825_company_824501000.pdf"
-      }
-    ],
-    "scores": {
-      "attention": 20,
-      "momentum": 0,
-      "technical": 15,
-      "fundamental": 5,
-      "total": 40
-    },
-    "code": "462870"
-  },
-  {
     "stock": "한전KPS",
     "count": 4,
     "reports": [
@@ -4480,6 +4730,44 @@
     "code": "051600"
   },
   {
+    "stock": "엘앤에프",
+    "count": 4,
+    "reports": [
+      {
+        "title": "시작되는 LFP 공급",
+        "broker": "IBK투자증권",
+        "date": "26.08.07",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/40/20260807_company_912875000.pdf"
+      },
+      {
+        "title": "본업은 견조, 다음은 LFP",
+        "broker": "신한투자증권",
+        "date": "26.08.07",
+        "pdf_url": ""
+      },
+      {
+        "title": "견조한 출하량 속 하반기는 LFP 양극재 검증..",
+        "broker": "키움증권",
+        "date": "26.08.07",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/39/20260807_company_606636000.pdf"
+      },
+      {
+        "title": "LFP 양산 본격화로 추가 성장 동력 확보",
+        "broker": "iM증권",
+        "date": "26.08.07",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/61/20260807_company_574584000.pdf"
+      }
+    ],
+    "scores": {
+      "attention": 20,
+      "momentum": 0,
+      "technical": 15,
+      "fundamental": 5,
+      "total": 40
+    },
+    "code": "066970"
+  },
+  {
     "stock": "SK이노베이션",
     "count": 4,
     "reports": [
@@ -4516,6 +4804,38 @@
       "total": 40
     },
     "code": "096770"
+  },
+  {
+    "stock": "저스템",
+    "count": 3,
+    "reports": [
+      {
+        "title": "압도적 실적 성장 지속될 것",
+        "broker": "SK증권",
+        "date": "26.08.13",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/64/20260813_company_148833000.pdf"
+      },
+      {
+        "title": "2Q26 Review: 27년 영익 10배 성장, 27F P/E ..",
+        "broker": "한화투자증권",
+        "date": "26.08.19",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/16/20260819_company_889306000.pdf"
+      },
+      {
+        "title": "2027년 영업이익 500억을 향하여",
+        "broker": "대신증권",
+        "date": "26.09.01",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/15/20260901_company_893572000.pdf"
+      }
+    ],
+    "scores": {
+      "attention": 20,
+      "momentum": 0,
+      "technical": 15,
+      "fundamental": 5,
+      "total": 40
+    },
+    "code": "417840"
   },
   {
     "stock": "LS에코에너지",
@@ -4678,6 +4998,38 @@
     "code": "052690"
   },
   {
+    "stock": "인바디",
+    "count": 3,
+    "reports": [
+      {
+        "title": "인비디아",
+        "broker": "키움증권",
+        "date": "26.08.07",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/39/20260807_company_929183000.pdf"
+      },
+      {
+        "title": "10년만에 찾아온 랠리엔 이유가 있다",
+        "broker": "미래에셋증권",
+        "date": "26.08.07",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/56/20260807_company_702250000.pdf"
+      },
+      {
+        "title": "한미약품의 동반자",
+        "broker": "IBK투자증권",
+        "date": "26.08.27",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/40/20260827_company_662801000.pdf"
+      }
+    ],
+    "scores": {
+      "attention": 20,
+      "momentum": 0,
+      "technical": 15,
+      "fundamental": 5,
+      "total": 40
+    },
+    "code": "041830"
+  },
+  {
     "stock": "이수페타시스",
     "count": 3,
     "reports": [
@@ -4710,6 +5062,26 @@
     "code": "007660"
   },
   {
+    "stock": "ISC",
+    "count": 1,
+    "reports": [
+      {
+        "title": "AI 수요 확대와 함께 성장의 축도 넓어진다",
+        "broker": "한화투자증권",
+        "date": "26.08.13",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/16/20260813_company_276466000.pdf"
+      }
+    ],
+    "scores": {
+      "attention": 10,
+      "momentum": 10,
+      "technical": 15,
+      "fundamental": 5,
+      "total": 40
+    },
+    "code": "095340"
+  },
+  {
     "stock": "GC메디아이",
     "count": 1,
     "reports": [
@@ -4728,6 +5100,26 @@
       "total": 40
     },
     "code": "032620"
+  },
+  {
+    "stock": "대신증권",
+    "count": 1,
+    "reports": [
+      {
+        "title": "2Q26 Review: 평가이익이 견인한 어닝 서프라..",
+        "broker": "SK증권",
+        "date": "26.08.12",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/64/20260812_company_303653000.pdf"
+      }
+    ],
+    "scores": {
+      "attention": 10,
+      "momentum": 0,
+      "technical": 25,
+      "fundamental": 5,
+      "total": 40
+    },
+    "code": "003540"
   },
   {
     "stock": "경동나비엔",
@@ -4768,26 +5160,6 @@
       "total": 40
     },
     "code": "247540"
-  },
-  {
-    "stock": "포스코퓨처엠",
-    "count": 1,
-    "reports": [
-      {
-        "title": "[NDR 후기] 2027년 가동률 회복 본격화",
-        "broker": "유안타증권",
-        "date": "26.08.10",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/18/20260810_company_327295000.pdf"
-      }
-    ],
-    "scores": {
-      "attention": 10,
-      "momentum": 0,
-      "technical": 25,
-      "fundamental": 5,
-      "total": 40
-    },
-    "code": "003670"
   },
   {
     "stock": "LG씨엔에스",
@@ -4850,6 +5222,26 @@
     "code": "339770"
   },
   {
+    "stock": "삼표시멘트",
+    "count": 1,
+    "reports": [
+      {
+        "title": "본업은 회복, 성수동 프리미엄은 경계",
+        "broker": "한국IR협의회",
+        "date": "26.08.10",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/74/20260810_company_126309000.pdf"
+      }
+    ],
+    "scores": {
+      "attention": 10,
+      "momentum": 0,
+      "technical": 25,
+      "fundamental": 5,
+      "total": 40
+    },
+    "code": "038500"
+  },
+  {
     "stock": "이랜텍",
     "count": 1,
     "reports": [
@@ -4868,6 +5260,26 @@
       "total": 40
     },
     "code": "054210"
+  },
+  {
+    "stock": "삼성증권",
+    "count": 1,
+    "reports": [
+      {
+        "title": "기록적인 Top-line, 그러나 비용으로 상쇄된 ..",
+        "broker": "대신증권",
+        "date": "26.08.07",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/15/20260807_company_521073000.pdf"
+      }
+    ],
+    "scores": {
+      "attention": 10,
+      "momentum": 0,
+      "technical": 25,
+      "fundamental": 5,
+      "total": 40
+    },
+    "code": "016360"
   },
   {
     "stock": "텔레칩스",
@@ -5030,6 +5442,26 @@
     "code": "0001A0"
   },
   {
+    "stock": "금강공업",
+    "count": 1,
+    "reports": [
+      {
+        "title": "강관에서 모듈러까지, 건설·산업 소재의 전 ..",
+        "broker": "NICE평가정보",
+        "date": "26.08.14",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/69/20260814_company_762404000.pdf"
+      }
+    ],
+    "scores": {
+      "attention": 10,
+      "momentum": 0,
+      "technical": 25,
+      "fundamental": 5,
+      "total": 40
+    },
+    "code": "014280"
+  },
+  {
     "stock": "크라우드웍스",
     "count": 1,
     "reports": [
@@ -5070,6 +5502,26 @@
     "code": "307950"
   },
   {
+    "stock": "SNT모티브",
+    "count": 1,
+    "reports": [
+      {
+        "title": "상반기 안정적 수익성, 하반기부터 모터 매출..",
+        "broker": "한화투자증권",
+        "date": "26.08.18",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/16/20260818_company_25121000.pdf"
+      }
+    ],
+    "scores": {
+      "attention": 10,
+      "momentum": 0,
+      "technical": 25,
+      "fundamental": 5,
+      "total": 40
+    },
+    "code": "064960"
+  },
+  {
     "stock": "노바렉스",
     "count": 1,
     "reports": [
@@ -5088,6 +5540,26 @@
       "total": 40
     },
     "code": "194700"
+  },
+  {
+    "stock": "HJ중공업",
+    "count": 1,
+    "reports": [
+      {
+        "title": "성장하는 상선. 다가오는 군함 수출. 저렴한 ..",
+        "broker": "DS투자증권",
+        "date": "26.08.18",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/66/20260818_company_403111000.pdf"
+      }
+    ],
+    "scores": {
+      "attention": 10,
+      "momentum": 0,
+      "technical": 25,
+      "fundamental": 5,
+      "total": 40
+    },
+    "code": "097230"
   },
   {
     "stock": "에스엘",
@@ -5170,6 +5642,26 @@
     "code": "010280"
   },
   {
+    "stock": "유니테스트",
+    "count": 1,
+    "reports": [
+      {
+        "title": "달라진 이익 체력",
+        "broker": "신한투자증권",
+        "date": "26.08.18",
+        "pdf_url": ""
+      }
+    ],
+    "scores": {
+      "attention": 10,
+      "momentum": 0,
+      "technical": 25,
+      "fundamental": 5,
+      "total": 40
+    },
+    "code": "086390"
+  },
+  {
     "stock": "미래에셋생명",
     "count": 1,
     "reports": [
@@ -5188,6 +5680,26 @@
       "total": 40
     },
     "code": "085620"
+  },
+  {
+    "stock": "명신산업",
+    "count": 1,
+    "reports": [
+      {
+        "title": "실적은 반등, 밸류에이션은 지배구조에 할인",
+        "broker": "하나증권",
+        "date": "26.08.19",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/57/20260819_company_877441000.pdf"
+      }
+    ],
+    "scores": {
+      "attention": 10,
+      "momentum": 0,
+      "technical": 25,
+      "fundamental": 5,
+      "total": 40
+    },
+    "code": "009900"
   },
   {
     "stock": "와이지-원",
@@ -5350,6 +5862,26 @@
     "code": "264450"
   },
   {
+    "stock": "선익시스템",
+    "count": 1,
+    "reports": [
+      {
+        "title": "실적 부진 끝, 다가오는 반등의 시간",
+        "broker": "IBK투자증권",
+        "date": "26.08.20",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/40/20260820_company_175675000.pdf"
+      }
+    ],
+    "scores": {
+      "attention": 10,
+      "momentum": 0,
+      "technical": 25,
+      "fundamental": 5,
+      "total": 40
+    },
+    "code": "171090"
+  },
+  {
     "stock": "메디톡스",
     "count": 1,
     "reports": [
@@ -5368,26 +5900,6 @@
       "total": 40
     },
     "code": "086900"
-  },
-  {
-    "stock": "아가방컴퍼니",
-    "count": 1,
-    "reports": [
-      {
-        "title": "영업실적 개선과 확대되는 자사주 매입",
-        "broker": "한국IR협의회",
-        "date": "26.08.20",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/74/20260820_company_427141000.pdf"
-      }
-    ],
-    "scores": {
-      "attention": 10,
-      "momentum": 0,
-      "technical": 25,
-      "fundamental": 5,
-      "total": 40
-    },
-    "code": "013990"
   },
   {
     "stock": "고영",
@@ -5570,6 +6082,26 @@
     "code": "185750"
   },
   {
+    "stock": "삼성물산",
+    "count": 1,
+    "reports": [
+      {
+        "title": "주주환원, 기대에서 확신으로",
+        "broker": "SK증권",
+        "date": "26.08.24",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/64/20260824_company_930117000.pdf"
+      }
+    ],
+    "scores": {
+      "attention": 10,
+      "momentum": 0,
+      "technical": 25,
+      "fundamental": 5,
+      "total": 40
+    },
+    "code": "028260"
+  },
+  {
     "stock": "LS ELECTRIC",
     "count": 1,
     "reports": [
@@ -5608,6 +6140,26 @@
       "total": 40
     },
     "code": "267260"
+  },
+  {
+    "stock": "디앤씨미디어",
+    "count": 1,
+    "reports": [
+      {
+        "title": "27~28년 돌아올 <나혼렙> 극장판",
+        "broker": "신한투자증권",
+        "date": "26.08.24",
+        "pdf_url": ""
+      }
+    ],
+    "scores": {
+      "attention": 10,
+      "momentum": 0,
+      "technical": 25,
+      "fundamental": 5,
+      "total": 40
+    },
+    "code": "263720"
   },
   {
     "stock": "에스비비테크",
@@ -5710,6 +6262,46 @@
     "code": "123410"
   },
   {
+    "stock": "HD한국조선해양",
+    "count": 1,
+    "reports": [
+      {
+        "title": "무적의 손익비, 주주환원 확대의 적기",
+        "broker": "유안타증권",
+        "date": "26.08.25",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/18/20260825_company_605782000.pdf"
+      }
+    ],
+    "scores": {
+      "attention": 10,
+      "momentum": 0,
+      "technical": 25,
+      "fundamental": 5,
+      "total": 40
+    },
+    "code": "009540"
+  },
+  {
+    "stock": "NH투자증권",
+    "count": 1,
+    "reports": [
+      {
+        "title": "업종 투심이 부진할 때 최선의 선택지",
+        "broker": "iM증권",
+        "date": "26.08.25",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/61/20260825_company_25846000.pdf"
+      }
+    ],
+    "scores": {
+      "attention": 10,
+      "momentum": 0,
+      "technical": 25,
+      "fundamental": 5,
+      "total": 40
+    },
+    "code": "005940"
+  },
+  {
     "stock": "세미파이브",
     "count": 1,
     "reports": [
@@ -5750,26 +6342,6 @@
     "code": "042510"
   },
   {
-    "stock": "메쎄이상",
-    "count": 1,
-    "reports": [
-      {
-        "title": "국내 전시산업의 독보적인 상장사",
-        "broker": "한국IR협의회",
-        "date": "26.08.28",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/74/20260828_company_542309000.pdf"
-      }
-    ],
-    "scores": {
-      "attention": 10,
-      "momentum": 0,
-      "technical": 25,
-      "fundamental": 5,
-      "total": 40
-    },
-    "code": "408920"
-  },
-  {
     "stock": "페스카로",
     "count": 1,
     "reports": [
@@ -5788,6 +6360,26 @@
       "total": 40
     },
     "code": "0015S0"
+  },
+  {
+    "stock": "그래피",
+    "count": 1,
+    "reports": [
+      {
+        "title": "형상기억 소재에서 디지털 덴티스트리로 진화",
+        "broker": "한국IR협의회",
+        "date": "26.08.28",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/74/20260828_company_240139000.pdf"
+      }
+    ],
+    "scores": {
+      "attention": 10,
+      "momentum": 0,
+      "technical": 25,
+      "fundamental": 5,
+      "total": 40
+    },
+    "code": "318060"
   },
   {
     "stock": "나래나노텍",
@@ -5890,6 +6482,26 @@
     "code": "092190"
   },
   {
+    "stock": "스틱인베스트먼트",
+    "count": 1,
+    "reports": [
+      {
+        "title": "자본효율성 극대화 주주환원 정책",
+        "broker": "한국IR협의회",
+        "date": "26.08.31",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/74/20260831_company_40638000.pdf"
+      }
+    ],
+    "scores": {
+      "attention": 10,
+      "momentum": 0,
+      "technical": 25,
+      "fundamental": 5,
+      "total": 40
+    },
+    "code": "026890"
+  },
+  {
     "stock": "에이비엘바이오",
     "count": 1,
     "reports": [
@@ -5948,6 +6560,26 @@
       "total": 40
     },
     "code": "122640"
+  },
+  {
+    "stock": "피엔티",
+    "count": 1,
+    "reports": [
+      {
+        "title": "고객사 다변화. 소재 사업 방향성이 중요",
+        "broker": "미래에셋증권",
+        "date": "26.09.01",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/56/20260901_company_88334000.pdf"
+      }
+    ],
+    "scores": {
+      "attention": 10,
+      "momentum": 0,
+      "technical": 25,
+      "fundamental": 5,
+      "total": 40
+    },
+    "code": "137400"
   },
   {
     "stock": "RFHIC",
@@ -6090,26 +6722,6 @@
     "code": "114190"
   },
   {
-    "stock": "승일",
-    "count": 1,
-    "reports": [
-      {
-        "title": "[AI] 에어졸관·일반관을 OEM 생산하는 제관..",
-        "broker": "한국IR협의회",
-        "date": "26.09.04",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/74/20260904_company_777963000.pdf"
-      }
-    ],
-    "scores": {
-      "attention": 10,
-      "momentum": 10,
-      "technical": 15,
-      "fundamental": 5,
-      "total": 40
-    },
-    "code": "049830"
-  },
-  {
     "stock": "오름테라퓨틱",
     "count": 1,
     "reports": [
@@ -6166,44 +6778,6 @@
       "total": 35
     },
     "code": "089860"
-  },
-  {
-    "stock": "삼성전자",
-    "count": 4,
-    "reports": [
-      {
-        "title": "비중확대의 적기",
-        "broker": "미래에셋증권",
-        "date": "26.08.11",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/56/20260811_company_224552000.pdf"
-      },
-      {
-        "title": "사방에서 울리는 낭보들",
-        "broker": "미래에셋증권",
-        "date": "26.08.14",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/56/20260814_company_333834000.pdf"
-      },
-      {
-        "title": "공포가 클수록 중심을 잡자",
-        "broker": "미래에셋증권",
-        "date": "26.08.26",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/56/20260826_company_822457000.pdf"
-      },
-      {
-        "title": "HBM으로 매크로 우려 극복",
-        "broker": "미래에셋증권",
-        "date": "26.09.07",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/56/20260907_company_868953000.pdf"
-      }
-    ],
-    "scores": {
-      "attention": 20,
-      "momentum": 10,
-      "technical": 0,
-      "fundamental": 5,
-      "total": 35
-    },
-    "code": "005930"
   },
   {
     "stock": "스튜디오드래곤",
@@ -6308,36 +6882,36 @@
     "code": "241710"
   },
   {
-    "stock": "코오롱인더",
+    "stock": "오리온",
     "count": 3,
     "reports": [
       {
-        "title": "하반기 mPPO와 CPI 필름이 온다",
-        "broker": "하나증권",
-        "date": "26.08.10",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/57/20260810_company_491290000.pdf"
+        "title": "견조한 성장 흐름",
+        "broker": "한화투자증권",
+        "date": "26.08.11",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/16/20260811_company_368805000.pdf"
       },
       {
-        "title": "화학인데, AI와 폴더블까지",
+        "title": "경쟁 심화, 원가 부담은 아쉽지만 러시아는 ..",
+        "broker": "교보증권",
+        "date": "26.08.11",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/62/20260811_company_986263000.pdf"
+      },
+      {
+        "title": "전 지역 성장으로 증명하다",
         "broker": "신한투자증권",
-        "date": "26.08.10",
+        "date": "26.08.11",
         "pdf_url": ""
-      },
-      {
-        "title": "다시 10만원에 도전할 것이다!",
-        "broker": "유안타증권",
-        "date": "26.08.18",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/18/20260818_company_9996000.pdf"
       }
     ],
     "scores": {
       "attention": 20,
-      "momentum": 10,
-      "technical": 0,
+      "momentum": 0,
+      "technical": 10,
       "fundamental": 5,
       "total": 35
     },
-    "code": "120110"
+    "code": "271560"
   },
   {
     "stock": "신세계인터내셔날",
@@ -6364,6 +6938,32 @@
       "total": 35
     },
     "code": "031430"
+  },
+  {
+    "stock": "네오위즈",
+    "count": 2,
+    "reports": [
+      {
+        "title": "기존작으로 기초 체력 유지 중",
+        "broker": "신한투자증권",
+        "date": "26.08.13",
+        "pdf_url": ""
+      },
+      {
+        "title": "신작 모멘텀 부재",
+        "broker": "유진투자증권",
+        "date": "26.08.14",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/63/20260814_company_657299000.pdf"
+      }
+    ],
+    "scores": {
+      "attention": 15,
+      "momentum": 0,
+      "technical": 15,
+      "fundamental": 5,
+      "total": 35
+    },
+    "code": "095660"
   },
   {
     "stock": "삼성SDI",
@@ -6496,58 +7096,6 @@
     "code": "017960"
   },
   {
-    "stock": "CJ프레시웨이",
-    "count": 2,
-    "reports": [
-      {
-        "title": "높은 성벽이 쌓아지는 과정",
-        "broker": "IBK투자증권",
-        "date": "26.08.07",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/40/20260807_company_454100000.pdf"
-      },
-      {
-        "title": "식봄 GMV 고성장으로 매출 성장 가속화 전망",
-        "broker": "키움증권",
-        "date": "26.08.07",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/39/20260807_company_845100000.pdf"
-      }
-    ],
-    "scores": {
-      "attention": 15,
-      "momentum": 0,
-      "technical": 15,
-      "fundamental": 5,
-      "total": 35
-    },
-    "code": "051500"
-  },
-  {
-    "stock": "GST",
-    "count": 2,
-    "reports": [
-      {
-        "title": "10여년 만에 족쇄를 풀다",
-        "broker": "IBK투자증권",
-        "date": "26.08.07",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/40/20260810_company_444207000.pdf"
-      },
-      {
-        "title": "반도체 투자 확대로 사상 최대 실적 및 칠러 ..",
-        "broker": "iM증권",
-        "date": "26.09.07",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/61/20260907_company_544387000.pdf"
-      }
-    ],
-    "scores": {
-      "attention": 15,
-      "momentum": 15,
-      "technical": 0,
-      "fundamental": 5,
-      "total": 35
-    },
-    "code": "083450"
-  },
-  {
     "stock": "동성화인텍",
     "count": 2,
     "reports": [
@@ -6598,32 +7146,6 @@
       "total": 35
     },
     "code": null
-  },
-  {
-    "stock": "피에스케이홀딩스",
-    "count": 2,
-    "reports": [
-      {
-        "title": "하반기 실적 쏠림 심화",
-        "broker": "신한투자증권",
-        "date": "26.08.18",
-        "pdf_url": ""
-      },
-      {
-        "title": "홀딩스의 시간이 온다",
-        "broker": "DS투자증권",
-        "date": "26.09.07",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/66/20260907_company_169484000.pdf"
-      }
-    ],
-    "scores": {
-      "attention": 15,
-      "momentum": 0,
-      "technical": 15,
-      "fundamental": 5,
-      "total": 35
-    },
-    "code": "031980"
   },
   {
     "stock": "신성이엔지",
@@ -6704,32 +7226,6 @@
     "code": "166090"
   },
   {
-    "stock": "한국토지신탁",
-    "count": 2,
-    "reports": [
-      {
-        "title": "두드러지는 도시정비 수주",
-        "broker": "한화투자증권",
-        "date": "26.09.01",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/16/20260901_company_246585000.pdf"
-      },
-      {
-        "title": "상반기 보다 나을 하반기를 기대",
-        "broker": "신한투자증권",
-        "date": "26.09.02",
-        "pdf_url": ""
-      }
-    ],
-    "scores": {
-      "attention": 15,
-      "momentum": 15,
-      "technical": 0,
-      "fundamental": 5,
-      "total": 35
-    },
-    "code": "034830"
-  },
-  {
     "stock": "에스원",
     "count": 1,
     "reports": [
@@ -6748,68 +7244,6 @@
       "total": 35
     },
     "code": "012750"
-  },
-  {
-    "stock": "신세계",
-    "count": 8,
-    "reports": [
-      {
-        "title": "2Q26 Review: 지속되는 성장, 확대되는 수익..",
-        "broker": "교보증권",
-        "date": "26.08.12",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/62/20260812_company_206306000.pdf"
-      },
-      {
-        "title": "2Q26 Review : 길게 보면, 아무 일도 아닐 것",
-        "broker": "한화투자증권",
-        "date": "26.08.12",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/16/20260812_company_768812000.pdf"
-      },
-      {
-        "title": "잠깐 쉬어가는 시기",
-        "broker": "하나증권",
-        "date": "26.08.12",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/57/20260812_company_748780000.pdf"
-      },
-      {
-        "title": "모든 사업부가 그냥 다 좋다",
-        "broker": "대신증권",
-        "date": "26.08.12",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/15/20260812_company_925697000.pdf"
-      },
-      {
-        "title": "2Q26 Review: 나쁜건 투자 심리 뿐",
-        "broker": "유진투자증권",
-        "date": "26.08.12",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/63/20260812_company_630727000.pdf"
-      },
-      {
-        "title": "백화점 성장세는 여전히 압도적",
-        "broker": "키움증권",
-        "date": "26.08.12",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/39/20260812_company_295947000.pdf"
-      },
-      {
-        "title": "백화점 최후의 보루",
-        "broker": "신한투자증권",
-        "date": "26.08.12",
-        "pdf_url": ""
-      },
-      {
-        "title": "2분기 실적 미스는 없었다.",
-        "broker": "IBK투자증권",
-        "date": "26.08.12",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/40/20260812_company_136249000.pdf"
-      }
-    ],
-    "scores": {
-      "attention": 25,
-      "momentum": 0,
-      "technical": 0,
-      "fundamental": 5,
-      "total": 30
-    },
-    "code": "004170"
   },
   {
     "stock": "NC",
@@ -7024,50 +7458,6 @@
     "code": "003230"
   },
   {
-    "stock": "한국전력",
-    "count": 5,
-    "reports": [
-      {
-        "title": "특이사항 없이 부진했던 실적",
-        "broker": "하나증권",
-        "date": "26.08.13",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/57/20260813_company_408685000.pdf"
-      },
-      {
-        "title": "원전의 빈자리, 믹스를 놓치다",
-        "broker": "유진투자증권",
-        "date": "26.08.13",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/63/20260813_company_112027000.pdf"
-      },
-      {
-        "title": "원전의 빈자리가 느껴진 2Q26",
-        "broker": "키움증권",
-        "date": "26.08.13",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/39/20260813_company_915052000.pdf"
-      },
-      {
-        "title": "하반기 본격화될 비용 부담",
-        "broker": "iM증권",
-        "date": "26.08.13",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/61/20260813_company_597145000.pdf"
-      },
-      {
-        "title": "어려운 하반기를 앞두고 예상 밖의 부진",
-        "broker": "신한투자증권",
-        "date": "26.08.13",
-        "pdf_url": ""
-      }
-    ],
-    "scores": {
-      "attention": 25,
-      "momentum": 0,
-      "technical": 0,
-      "fundamental": 5,
-      "total": 30
-    },
-    "code": "015760"
-  },
-  {
     "stock": "CJ대한통운",
     "count": 5,
     "reports": [
@@ -7110,50 +7500,6 @@
       "total": 30
     },
     "code": "000120"
-  },
-  {
-    "stock": "한국가스공사",
-    "count": 5,
-    "reports": [
-      {
-        "title": "2Q review- 우려를 불식시키는 호실적 달성",
-        "broker": "삼성증권",
-        "date": "26.08.12",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/78/20260812_company_35834000.pdf"
-      },
-      {
-        "title": "미수금 다시 증가 시작",
-        "broker": "유진투자증권",
-        "date": "26.08.11",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/63/20260811_company_889659000.pdf"
-      },
-      {
-        "title": "빠르게 나타난 자원개발 실적 개선",
-        "broker": "하나증권",
-        "date": "26.08.10",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/57/20260810_company_373428000.pdf"
-      },
-      {
-        "title": "해외 사업은 순항, 미수금은 숙제",
-        "broker": "신한투자증권",
-        "date": "26.08.10",
-        "pdf_url": ""
-      },
-      {
-        "title": "2Q26 Review: 호실적과 자원 개발 모멘텀",
-        "broker": "메리츠증권",
-        "date": "26.08.18",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/17/20260818_company_791597000.pdf"
-      }
-    ],
-    "scores": {
-      "attention": 25,
-      "momentum": 0,
-      "technical": 0,
-      "fundamental": 5,
-      "total": 30
-    },
-    "code": "036460"
   },
   {
     "stock": "농심",
@@ -7200,32 +7546,6 @@
     "code": "004370"
   },
   {
-    "stock": "아모레퍼시픽",
-    "count": 2,
-    "reports": [
-      {
-        "title": "남은 건 확장뿐",
-        "broker": "IBK투자증권",
-        "date": "26.08.31",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/40/20260831_company_630424000.pdf"
-      },
-      {
-        "title": "안정적인 실적 성장 궤도 진입",
-        "broker": "SK증권",
-        "date": "26.09.07",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/64/20260907_company_893671000.pdf"
-      }
-    ],
-    "scores": {
-      "attention": 15,
-      "momentum": 0,
-      "technical": 10,
-      "fundamental": 5,
-      "total": 30
-    },
-    "code": "090430"
-  },
-  {
     "stock": "서울반도체",
     "count": 1,
     "reports": [
@@ -7244,26 +7564,6 @@
       "total": 30
     },
     "code": "046890"
-  },
-  {
-    "stock": "대신증권",
-    "count": 1,
-    "reports": [
-      {
-        "title": "2Q26 Review: 평가이익이 견인한 어닝 서프라..",
-        "broker": "SK증권",
-        "date": "26.08.12",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/64/20260812_company_303653000.pdf"
-      }
-    ],
-    "scores": {
-      "attention": 10,
-      "momentum": 0,
-      "technical": 15,
-      "fundamental": 5,
-      "total": 30
-    },
-    "code": "003540"
   },
   {
     "stock": "오스코텍",
@@ -7346,6 +7646,46 @@
     "code": "353200"
   },
   {
+    "stock": "핑거",
+    "count": 1,
+    "reports": [
+      {
+        "title": "금융 IT 업체의 사업 확장기",
+        "broker": "키움증권",
+        "date": "26.08.11",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/39/20260811_company_683043000.pdf"
+      }
+    ],
+    "scores": {
+      "attention": 10,
+      "momentum": 0,
+      "technical": 15,
+      "fundamental": 5,
+      "total": 30
+    },
+    "code": "163730"
+  },
+  {
+    "stock": "뉴파워프라즈마",
+    "count": 1,
+    "reports": [
+      {
+        "title": "국내를 넘어 해외가 이끄는 성장",
+        "broker": "한국IR협의회",
+        "date": "26.08.11",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/74/20260811_company_173520000.pdf"
+      }
+    ],
+    "scores": {
+      "attention": 10,
+      "momentum": 0,
+      "technical": 15,
+      "fundamental": 5,
+      "total": 30
+    },
+    "code": "144960"
+  },
+  {
     "stock": "AP시스템",
     "count": 1,
     "reports": [
@@ -7364,66 +7704,6 @@
       "total": 30
     },
     "code": "265520"
-  },
-  {
-    "stock": "현대지에프홀딩스",
-    "count": 1,
-    "reports": [
-      {
-        "title": "높은 주주환월과 주주 우호적 지배구조 개편",
-        "broker": "SK증권",
-        "date": "26.08.10",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/64/20260810_company_483126000.pdf"
-      }
-    ],
-    "scores": {
-      "attention": 10,
-      "momentum": 0,
-      "technical": 15,
-      "fundamental": 5,
-      "total": 30
-    },
-    "code": "005440"
-  },
-  {
-    "stock": "삼표시멘트",
-    "count": 1,
-    "reports": [
-      {
-        "title": "본업은 회복, 성수동 프리미엄은 경계",
-        "broker": "한국IR협의회",
-        "date": "26.08.10",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/74/20260810_company_126309000.pdf"
-      }
-    ],
-    "scores": {
-      "attention": 10,
-      "momentum": 0,
-      "technical": 15,
-      "fundamental": 5,
-      "total": 30
-    },
-    "code": "038500"
-  },
-  {
-    "stock": "삼성증권",
-    "count": 1,
-    "reports": [
-      {
-        "title": "기록적인 Top-line, 그러나 비용으로 상쇄된 ..",
-        "broker": "대신증권",
-        "date": "26.08.07",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/15/20260807_company_521073000.pdf"
-      }
-    ],
-    "scores": {
-      "attention": 10,
-      "momentum": 0,
-      "technical": 15,
-      "fundamental": 5,
-      "total": 30
-    },
-    "code": "016360"
   },
   {
     "stock": "현대코퍼레이션",
@@ -7484,6 +7764,26 @@
       "total": 30
     },
     "code": "024800"
+  },
+  {
+    "stock": "서희건설",
+    "count": 1,
+    "reports": [
+      {
+        "title": "지역주택조합 시장을 선도하는 탁월한 원가경..",
+        "broker": "NICE평가정보",
+        "date": "26.08.07",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/69/20260807_company_272490000.pdf"
+      }
+    ],
+    "scores": {
+      "attention": 10,
+      "momentum": 0,
+      "technical": 15,
+      "fundamental": 5,
+      "total": 30
+    },
+    "code": "035890"
   },
   {
     "stock": "나라엠앤디",
@@ -7586,46 +7886,6 @@
     "code": "079430"
   },
   {
-    "stock": "금강공업",
-    "count": 1,
-    "reports": [
-      {
-        "title": "강관에서 모듈러까지, 건설·산업 소재의 전 ..",
-        "broker": "NICE평가정보",
-        "date": "26.08.14",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/69/20260814_company_762404000.pdf"
-      }
-    ],
-    "scores": {
-      "attention": 10,
-      "momentum": 0,
-      "technical": 15,
-      "fundamental": 5,
-      "total": 30
-    },
-    "code": "014280"
-  },
-  {
-    "stock": "HJ중공업",
-    "count": 1,
-    "reports": [
-      {
-        "title": "성장하는 상선. 다가오는 군함 수출. 저렴한 ..",
-        "broker": "DS투자증권",
-        "date": "26.08.18",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/66/20260818_company_403111000.pdf"
-      }
-    ],
-    "scores": {
-      "attention": 10,
-      "momentum": 0,
-      "technical": 15,
-      "fundamental": 5,
-      "total": 30
-    },
-    "code": "097230"
-  },
-  {
     "stock": "세아제강",
     "count": 1,
     "reports": [
@@ -7644,6 +7904,26 @@
       "total": 30
     },
     "code": "306200"
+  },
+  {
+    "stock": "한스바이오메드",
+    "count": 1,
+    "reports": [
+      {
+        "title": "외형 성장 지속, 수익성은 재정비 국면",
+        "broker": "유안타증권",
+        "date": "26.08.18",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/18/20260818_company_539636000.pdf"
+      }
+    ],
+    "scores": {
+      "attention": 10,
+      "momentum": 0,
+      "technical": 15,
+      "fundamental": 5,
+      "total": 30
+    },
+    "code": "042520"
   },
   {
     "stock": "하이비젼시스템",
@@ -7666,26 +7946,6 @@
     "code": "126700"
   },
   {
-    "stock": "유니테스트",
-    "count": 1,
-    "reports": [
-      {
-        "title": "달라진 이익 체력",
-        "broker": "신한투자증권",
-        "date": "26.08.18",
-        "pdf_url": ""
-      }
-    ],
-    "scores": {
-      "attention": 10,
-      "momentum": 0,
-      "technical": 15,
-      "fundamental": 5,
-      "total": 30
-    },
-    "code": "086390"
-  },
-  {
     "stock": "티에스이",
     "count": 1,
     "reports": [
@@ -7704,6 +7964,26 @@
       "total": 30
     },
     "code": "131290"
+  },
+  {
+    "stock": "리센스메디컬",
+    "count": 1,
+    "reports": [
+      {
+        "title": "안녕하세요리센스입니다잘부탁드립니다",
+        "broker": "SK증권",
+        "date": "26.08.18",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/64/20260818_company_797279000.pdf"
+      }
+    ],
+    "scores": {
+      "attention": 10,
+      "momentum": 0,
+      "technical": 15,
+      "fundamental": 5,
+      "total": 30
+    },
+    "code": "394420"
   },
   {
     "stock": "이오테크닉스",
@@ -7786,34 +8066,14 @@
     "code": "039840"
   },
   {
-    "stock": "휴메딕스",
+    "stock": "코리안리",
     "count": 1,
     "reports": [
       {
-        "title": "리투오 성장 및 필러 회복으로 사상 최대 실..",
+        "title": "호실적이나 구조적 성장이라고 보기는 어려움",
         "broker": "iM증권",
         "date": "26.08.18",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/61/20260818_company_909209000.pdf"
-      }
-    ],
-    "scores": {
-      "attention": 10,
-      "momentum": 15,
-      "technical": 0,
-      "fundamental": 5,
-      "total": 30
-    },
-    "code": "200670"
-  },
-  {
-    "stock": "명신산업",
-    "count": 1,
-    "reports": [
-      {
-        "title": "실적은 반등, 밸류에이션은 지배구조에 할인",
-        "broker": "하나증권",
-        "date": "26.08.19",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/57/20260819_company_877441000.pdf"
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/61/20260818_company_878600000.pdf"
       }
     ],
     "scores": {
@@ -7823,7 +8083,7 @@
       "fundamental": 5,
       "total": 30
     },
-    "code": "009900"
+    "code": "003690"
   },
   {
     "stock": "상신이디피",
@@ -7946,6 +8206,26 @@
     "code": "033640"
   },
   {
+    "stock": "씨엠티엑스",
+    "count": 1,
+    "reports": [
+      {
+        "title": "2Q26P Review: 11분기 연속 매출 성장세 지속",
+        "broker": "유진투자증권",
+        "date": "26.08.21",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/63/20260821_company_739786000.pdf"
+      }
+    ],
+    "scores": {
+      "attention": 10,
+      "momentum": 0,
+      "technical": 15,
+      "fundamental": 5,
+      "total": 30
+    },
+    "code": "388210"
+  },
+  {
     "stock": "성일하이텍",
     "count": 1,
     "reports": [
@@ -8046,46 +8326,6 @@
     "code": "001820"
   },
   {
-    "stock": "삼성물산",
-    "count": 1,
-    "reports": [
-      {
-        "title": "주주환원, 기대에서 확신으로",
-        "broker": "SK증권",
-        "date": "26.08.24",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/64/20260824_company_930117000.pdf"
-      }
-    ],
-    "scores": {
-      "attention": 10,
-      "momentum": 0,
-      "technical": 15,
-      "fundamental": 5,
-      "total": 30
-    },
-    "code": "028260"
-  },
-  {
-    "stock": "전진건설로봇",
-    "count": 1,
-    "reports": [
-      {
-        "title": "2Q26 Review: 글로벌 인프라 및 재건 수요 기..",
-        "broker": "유진투자증권",
-        "date": "26.08.24",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/63/20260824_company_818288000.pdf"
-      }
-    ],
-    "scores": {
-      "attention": 10,
-      "momentum": 0,
-      "technical": 15,
-      "fundamental": 5,
-      "total": 30
-    },
-    "code": "079900"
-  },
-  {
     "stock": "하나기술",
     "count": 1,
     "reports": [
@@ -8104,26 +8344,6 @@
       "total": 30
     },
     "code": "299030"
-  },
-  {
-    "stock": "디앤씨미디어",
-    "count": 1,
-    "reports": [
-      {
-        "title": "27~28년 돌아올 <나혼렙> 극장판",
-        "broker": "신한투자증권",
-        "date": "26.08.24",
-        "pdf_url": ""
-      }
-    ],
-    "scores": {
-      "attention": 10,
-      "momentum": 0,
-      "technical": 15,
-      "fundamental": 5,
-      "total": 30
-    },
-    "code": "263720"
   },
   {
     "stock": "압타바이오",
@@ -8146,26 +8366,6 @@
     "code": "293780"
   },
   {
-    "stock": "HD한국조선해양",
-    "count": 1,
-    "reports": [
-      {
-        "title": "무적의 손익비, 주주환원 확대의 적기",
-        "broker": "유안타증권",
-        "date": "26.08.25",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/18/20260825_company_605782000.pdf"
-      }
-    ],
-    "scores": {
-      "attention": 10,
-      "momentum": 0,
-      "technical": 15,
-      "fundamental": 5,
-      "total": 30
-    },
-    "code": "009540"
-  },
-  {
     "stock": "한화엔진",
     "count": 1,
     "reports": [
@@ -8184,6 +8384,26 @@
       "total": 30
     },
     "code": "082740"
+  },
+  {
+    "stock": "넥스틴",
+    "count": 1,
+    "reports": [
+      {
+        "title": "시간이 필요해",
+        "broker": "신한투자증권",
+        "date": "26.08.25",
+        "pdf_url": ""
+      }
+    ],
+    "scores": {
+      "attention": 10,
+      "momentum": 0,
+      "technical": 15,
+      "fundamental": 5,
+      "total": 30
+    },
+    "code": "348210"
   },
   {
     "stock": "덕산하이메탈",
@@ -8206,6 +8426,46 @@
     "code": "077360"
   },
   {
+    "stock": "천보",
+    "count": 1,
+    "reports": [
+      {
+        "title": "NDR 후기: 실적 바닥 통과 구간, 북미 OEM 서..",
+        "broker": "키움증권",
+        "date": "26.08.27",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/39/20260827_company_497301000.pdf"
+      }
+    ],
+    "scores": {
+      "attention": 10,
+      "momentum": 0,
+      "technical": 15,
+      "fundamental": 5,
+      "total": 30
+    },
+    "code": "278280"
+  },
+  {
+    "stock": "메쎄이상",
+    "count": 1,
+    "reports": [
+      {
+        "title": "국내 전시산업의 독보적인 상장사",
+        "broker": "한국IR협의회",
+        "date": "26.08.28",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/74/20260828_company_542309000.pdf"
+      }
+    ],
+    "scores": {
+      "attention": 10,
+      "momentum": 0,
+      "technical": 15,
+      "fundamental": 5,
+      "total": 30
+    },
+    "code": "408920"
+  },
+  {
     "stock": "싸이닉솔루션",
     "count": 1,
     "reports": [
@@ -8226,14 +8486,14 @@
     "code": "234030"
   },
   {
-    "stock": "그래피",
+    "stock": "TKG휴켐스",
     "count": 1,
     "reports": [
       {
-        "title": "형상기억 소재에서 디지털 덴티스트리로 진화",
-        "broker": "한국IR협의회",
+        "title": "2배의 EV/EBITDA가 정상화되기 위해 필요한 ..",
+        "broker": "IBK투자증권",
         "date": "26.08.28",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/74/20260828_company_240139000.pdf"
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/40/20260828_company_335456000.pdf"
       }
     ],
     "scores": {
@@ -8243,27 +8503,7 @@
       "fundamental": 5,
       "total": 30
     },
-    "code": "318060"
-  },
-  {
-    "stock": "아스플로",
-    "count": 1,
-    "reports": [
-      {
-        "title": "시공 부품에서 장비 부품으로, 2026년이 진입..",
-        "broker": "한국IR협의회",
-        "date": "26.08.28",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/74/20260828_company_36877000.pdf"
-      }
-    ],
-    "scores": {
-      "attention": 10,
-      "momentum": 0,
-      "technical": 15,
-      "fundamental": 5,
-      "total": 30
-    },
-    "code": "159010"
+    "code": "069260"
   },
   {
     "stock": "KSS해운",
@@ -8304,26 +8544,6 @@
       "total": 30
     },
     "code": "100840"
-  },
-  {
-    "stock": "스틱인베스트먼트",
-    "count": 1,
-    "reports": [
-      {
-        "title": "자본효율성 극대화 주주환원 정책",
-        "broker": "한국IR협의회",
-        "date": "26.08.31",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/74/20260831_company_40638000.pdf"
-      }
-    ],
-    "scores": {
-      "attention": 10,
-      "momentum": 0,
-      "technical": 15,
-      "fundamental": 5,
-      "total": 30
-    },
-    "code": "026890"
   },
   {
     "stock": "큐알티",
@@ -8386,26 +8606,6 @@
     "code": "075580"
   },
   {
-    "stock": "피엔티",
-    "count": 1,
-    "reports": [
-      {
-        "title": "고객사 다변화. 소재 사업 방향성이 중요",
-        "broker": "미래에셋증권",
-        "date": "26.09.01",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/56/20260901_company_88334000.pdf"
-      }
-    ],
-    "scores": {
-      "attention": 10,
-      "momentum": 0,
-      "technical": 15,
-      "fundamental": 5,
-      "total": 30
-    },
-    "code": "137400"
-  },
-  {
     "stock": "티씨머티리얼즈",
     "count": 1,
     "reports": [
@@ -8424,6 +8624,26 @@
       "total": 30
     },
     "code": "125020"
+  },
+  {
+    "stock": "팜스토리",
+    "count": 1,
+    "reports": [
+      {
+        "title": "안정적인 영업 실적과 주주환원의 확대",
+        "broker": "한국IR협의회",
+        "date": "26.09.02",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/74/20260902_company_688043000.pdf"
+      }
+    ],
+    "scores": {
+      "attention": 10,
+      "momentum": 0,
+      "technical": 15,
+      "fundamental": 5,
+      "total": 30
+    },
+    "code": "027710"
   },
   {
     "stock": "두산퓨얼셀",
@@ -8466,14 +8686,14 @@
     "code": "265740"
   },
   {
-    "stock": "월덱스",
+    "stock": "바이오솔루션",
     "count": 1,
     "reports": [
       {
-        "title": "이익 성장과 주주환원이 그리는 밸류업",
+        "title": "연골재생치료, 이제 시작일지도 모른다",
         "broker": "한국IR협의회",
-        "date": "26.09.04",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/74/20260904_company_712284000.pdf"
+        "date": "26.09.07",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/74/20260907_company_510362000.pdf"
       }
     ],
     "scores": {
@@ -8483,35 +8703,35 @@
       "fundamental": 5,
       "total": 30
     },
-    "code": "101160"
+    "code": "086820"
   },
   {
-    "stock": "엘앤에프",
+    "stock": "시프트업",
     "count": 4,
     "reports": [
       {
-        "title": "시작되는 LFP 공급",
-        "broker": "IBK투자증권",
-        "date": "26.08.07",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/40/20260807_company_912875000.pdf"
+        "title": "중장기 관점에서의 접근이 필요",
+        "broker": "미래에셋증권",
+        "date": "26.08.12",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/56/20260812_company_619416000.pdf"
       },
       {
-        "title": "본업은 견조, 다음은 LFP",
+        "title": "하반기에도 보여줄 견고함과 신선함",
         "broker": "신한투자증권",
-        "date": "26.08.07",
+        "date": "26.08.12",
         "pdf_url": ""
       },
       {
-        "title": "견조한 출하량 속 하반기는 LFP 양극재 검증..",
+        "title": "멀티 IP 기반 레벨업",
         "broker": "키움증권",
-        "date": "26.08.07",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/39/20260807_company_606636000.pdf"
+        "date": "26.08.18",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/39/20260818_company_11028000.pdf"
       },
       {
-        "title": "LFP 양산 본격화로 추가 성장 동력 확보",
-        "broker": "iM증권",
-        "date": "26.08.07",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/61/20260807_company_574584000.pdf"
+        "title": "캡콤 지향점을 위한 길",
+        "broker": "키움증권",
+        "date": "26.08.25",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/39/20260825_company_824501000.pdf"
       }
     ],
     "scores": {
@@ -8521,7 +8741,7 @@
       "fundamental": 5,
       "total": 25
     },
-    "code": "066970"
+    "code": "462870"
   },
   {
     "stock": "CJ",
@@ -8562,6 +8782,44 @@
     "code": "001040"
   },
   {
+    "stock": "삼성바이오로직스",
+    "count": 4,
+    "reports": [
+      {
+        "title": "유상증자, 기존 주주 가치 희석 제한적",
+        "broker": "DS투자증권",
+        "date": "26.08.31",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/66/20260831_company_457219000.pdf"
+      },
+      {
+        "title": "큰 성장을 위해서는 과감한 투자가 필요하다",
+        "broker": "하나증권",
+        "date": "26.08.31",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/57/20260831_company_73632000.pdf"
+      },
+      {
+        "title": "3조원 유상증자, 중장기 투자계획을 고려한 ..",
+        "broker": "대신증권",
+        "date": "26.08.31",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/15/20260831_company_999070000.pdf"
+      },
+      {
+        "title": "실탄 확보로 인수와 증설 본격화",
+        "broker": "키움증권",
+        "date": "26.08.31",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/39/20260831_company_191326000.pdf"
+      }
+    ],
+    "scores": {
+      "attention": 20,
+      "momentum": 0,
+      "technical": 0,
+      "fundamental": 5,
+      "total": 25
+    },
+    "code": "207940"
+  },
+  {
     "stock": "덕산네오룩스",
     "count": 3,
     "reports": [
@@ -8592,38 +8850,6 @@
       "total": 25
     },
     "code": "213420"
-  },
-  {
-    "stock": "저스템",
-    "count": 3,
-    "reports": [
-      {
-        "title": "압도적 실적 성장 지속될 것",
-        "broker": "SK증권",
-        "date": "26.08.13",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/64/20260813_company_148833000.pdf"
-      },
-      {
-        "title": "2Q26 Review: 27년 영익 10배 성장, 27F P/E ..",
-        "broker": "한화투자증권",
-        "date": "26.08.19",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/16/20260819_company_889306000.pdf"
-      },
-      {
-        "title": "2027년 영업이익 500억을 향하여",
-        "broker": "대신증권",
-        "date": "26.09.01",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/15/20260901_company_893572000.pdf"
-      }
-    ],
-    "scores": {
-      "attention": 20,
-      "momentum": 0,
-      "technical": 0,
-      "fundamental": 5,
-      "total": 25
-    },
-    "code": "417840"
   },
   {
     "stock": "펄어비스",
@@ -8658,38 +8884,6 @@
     "code": "263750"
   },
   {
-    "stock": "인바디",
-    "count": 3,
-    "reports": [
-      {
-        "title": "인비디아",
-        "broker": "키움증권",
-        "date": "26.08.07",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/39/20260807_company_929183000.pdf"
-      },
-      {
-        "title": "10년만에 찾아온 랠리엔 이유가 있다",
-        "broker": "미래에셋증권",
-        "date": "26.08.07",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/56/20260807_company_702250000.pdf"
-      },
-      {
-        "title": "한미약품의 동반자",
-        "broker": "IBK투자증권",
-        "date": "26.08.27",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/40/20260827_company_662801000.pdf"
-      }
-    ],
-    "scores": {
-      "attention": 20,
-      "momentum": 0,
-      "technical": 0,
-      "fundamental": 5,
-      "total": 25
-    },
-    "code": "041830"
-  },
-  {
     "stock": "롯데관광개발",
     "count": 3,
     "reports": [
@@ -8722,24 +8916,24 @@
     "code": "032350"
   },
   {
-    "stock": "ISC",
+    "stock": "카카오게임즈",
     "count": 1,
     "reports": [
       {
-        "title": "AI 수요 확대와 함께 성장의 축도 넓어진다",
-        "broker": "한화투자증권",
+        "title": "창의적 신작 게임성 요구",
+        "broker": "키움증권",
         "date": "26.08.13",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/16/20260813_company_276466000.pdf"
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/39/20260813_company_538870000.pdf"
       }
     ],
     "scores": {
       "attention": 10,
-      "momentum": 10,
-      "technical": 0,
+      "momentum": 0,
+      "technical": 10,
       "fundamental": 5,
       "total": 25
     },
-    "code": "095340"
+    "code": "293490"
   },
   {
     "stock": "GS",
@@ -8760,6 +8954,46 @@
       "total": 25
     },
     "code": "078930"
+  },
+  {
+    "stock": "디어유",
+    "count": 1,
+    "reports": [
+      {
+        "title": "성장의 무게 중심은 해외로",
+        "broker": "삼성증권",
+        "date": "26.08.12",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/78/20260812_company_5879000.pdf"
+      }
+    ],
+    "scores": {
+      "attention": 10,
+      "momentum": 0,
+      "technical": 10,
+      "fundamental": 5,
+      "total": 25
+    },
+    "code": "376300"
+  },
+  {
+    "stock": "포스코퓨처엠",
+    "count": 1,
+    "reports": [
+      {
+        "title": "[NDR 후기] 2027년 가동률 회복 본격화",
+        "broker": "유안타증권",
+        "date": "26.08.10",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/18/20260810_company_327295000.pdf"
+      }
+    ],
+    "scores": {
+      "attention": 10,
+      "momentum": 0,
+      "technical": 10,
+      "fundamental": 5,
+      "total": 25
+    },
+    "code": "003670"
   },
   {
     "stock": "삼성에피스홀딩스",
@@ -8802,6 +9036,26 @@
     "code": "323410"
   },
   {
+    "stock": "웹젠",
+    "count": 1,
+    "reports": [
+      {
+        "title": "시간이 더 필요하다",
+        "broker": "신한투자증권",
+        "date": "26.08.07",
+        "pdf_url": ""
+      }
+    ],
+    "scores": {
+      "attention": 10,
+      "momentum": 0,
+      "technical": 10,
+      "fundamental": 5,
+      "total": 25
+    },
+    "code": "069080"
+  },
+  {
     "stock": "하이트진로",
     "count": 1,
     "reports": [
@@ -8822,14 +9076,14 @@
     "code": "000080"
   },
   {
-    "stock": "SNT모티브",
+    "stock": "아가방컴퍼니",
     "count": 1,
     "reports": [
       {
-        "title": "상반기 안정적 수익성, 하반기부터 모터 매출..",
-        "broker": "한화투자증권",
-        "date": "26.08.18",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/16/20260818_company_25121000.pdf"
+        "title": "영업실적 개선과 확대되는 자사주 매입",
+        "broker": "한국IR협의회",
+        "date": "26.08.20",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/74/20260820_company_427141000.pdf"
       }
     ],
     "scores": {
@@ -8839,27 +9093,7 @@
       "fundamental": 5,
       "total": 25
     },
-    "code": "064960"
-  },
-  {
-    "stock": "아이마켓코리아",
-    "count": 1,
-    "reports": [
-      {
-        "title": "배당률 7%, 은행보다 낫다",
-        "broker": "IBK투자증권",
-        "date": "26.08.18",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/40/20260818_company_310657000.pdf"
-      }
-    ],
-    "scores": {
-      "attention": 10,
-      "momentum": 0,
-      "technical": 10,
-      "fundamental": 5,
-      "total": 25
-    },
-    "code": "122900"
+    "code": "013990"
   },
   {
     "stock": "한진",
@@ -8880,26 +9114,6 @@
       "total": 25
     },
     "code": "002320"
-  },
-  {
-    "stock": "사피엔반도체",
-    "count": 1,
-    "reports": [
-      {
-        "title": "2Q26 Review: AI 탑재 AR Glass 출시 경쟁 수..",
-        "broker": "유진투자증권",
-        "date": "26.08.24",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/63/20260824_company_563717000.pdf"
-      }
-    ],
-    "scores": {
-      "attention": 10,
-      "momentum": 10,
-      "technical": 0,
-      "fundamental": 5,
-      "total": 25
-    },
-    "code": "452430"
   },
   {
     "stock": "셀트리온제약",
@@ -9000,32 +9214,6 @@
       "total": 25
     },
     "code": "290550"
-  },
-  {
-    "stock": "네오위즈",
-    "count": 2,
-    "reports": [
-      {
-        "title": "기존작으로 기초 체력 유지 중",
-        "broker": "신한투자증권",
-        "date": "26.08.13",
-        "pdf_url": ""
-      },
-      {
-        "title": "신작 모멘텀 부재",
-        "broker": "유진투자증권",
-        "date": "26.08.14",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/63/20260814_company_657299000.pdf"
-      }
-    ],
-    "scores": {
-      "attention": 15,
-      "momentum": 0,
-      "technical": 0,
-      "fundamental": 5,
-      "total": 20
-    },
-    "code": "095660"
   },
   {
     "stock": "GKL",
@@ -9184,6 +9372,32 @@
     "code": "028670"
   },
   {
+    "stock": "CJ프레시웨이",
+    "count": 2,
+    "reports": [
+      {
+        "title": "높은 성벽이 쌓아지는 과정",
+        "broker": "IBK투자증권",
+        "date": "26.08.07",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/40/20260807_company_454100000.pdf"
+      },
+      {
+        "title": "식봄 GMV 고성장으로 매출 성장 가속화 전망",
+        "broker": "키움증권",
+        "date": "26.08.07",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/39/20260807_company_845100000.pdf"
+      }
+    ],
+    "scores": {
+      "attention": 15,
+      "momentum": 0,
+      "technical": 0,
+      "fundamental": 5,
+      "total": 20
+    },
+    "code": "051500"
+  },
+  {
     "stock": "영원무역",
     "count": 2,
     "reports": [
@@ -9314,6 +9528,32 @@
     "code": "246960"
   },
   {
+    "stock": "아모레퍼시픽",
+    "count": 2,
+    "reports": [
+      {
+        "title": "남은 건 확장뿐",
+        "broker": "IBK투자증권",
+        "date": "26.08.31",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/40/20260831_company_630424000.pdf"
+      },
+      {
+        "title": "안정적인 실적 성장 궤도 진입",
+        "broker": "SK증권",
+        "date": "26.09.07",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/64/20260907_company_893671000.pdf"
+      }
+    ],
+    "scores": {
+      "attention": 15,
+      "momentum": 0,
+      "technical": 0,
+      "fundamental": 5,
+      "total": 20
+    },
+    "code": "090430"
+  },
+  {
     "stock": "원익QnC",
     "count": 1,
     "reports": [
@@ -9332,26 +9572,6 @@
       "total": 15
     },
     "code": "074600"
-  },
-  {
-    "stock": "카카오게임즈",
-    "count": 1,
-    "reports": [
-      {
-        "title": "창의적 신작 게임성 요구",
-        "broker": "키움증권",
-        "date": "26.08.13",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/39/20260813_company_538870000.pdf"
-      }
-    ],
-    "scores": {
-      "attention": 10,
-      "momentum": 0,
-      "technical": 0,
-      "fundamental": 5,
-      "total": 15
-    },
-    "code": "293490"
   },
   {
     "stock": "레이언스",
@@ -9394,26 +9614,6 @@
     "code": "214320"
   },
   {
-    "stock": "디어유",
-    "count": 1,
-    "reports": [
-      {
-        "title": "성장의 무게 중심은 해외로",
-        "broker": "삼성증권",
-        "date": "26.08.12",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/78/20260812_company_5879000.pdf"
-      }
-    ],
-    "scores": {
-      "attention": 10,
-      "momentum": 0,
-      "technical": 0,
-      "fundamental": 5,
-      "total": 15
-    },
-    "code": "376300"
-  },
-  {
     "stock": "이녹스첨단소재",
     "count": 1,
     "reports": [
@@ -9432,46 +9632,6 @@
       "total": 15
     },
     "code": "272290"
-  },
-  {
-    "stock": "핑거",
-    "count": 1,
-    "reports": [
-      {
-        "title": "금융 IT 업체의 사업 확장기",
-        "broker": "키움증권",
-        "date": "26.08.11",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/39/20260811_company_683043000.pdf"
-      }
-    ],
-    "scores": {
-      "attention": 10,
-      "momentum": 0,
-      "technical": 0,
-      "fundamental": 5,
-      "total": 15
-    },
-    "code": "163730"
-  },
-  {
-    "stock": "뉴파워프라즈마",
-    "count": 1,
-    "reports": [
-      {
-        "title": "국내를 넘어 해외가 이끄는 성장",
-        "broker": "한국IR협의회",
-        "date": "26.08.11",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/74/20260811_company_173520000.pdf"
-      }
-    ],
-    "scores": {
-      "attention": 10,
-      "momentum": 0,
-      "technical": 0,
-      "fundamental": 5,
-      "total": 15
-    },
-    "code": "144960"
   },
   {
     "stock": "CJ CGV",
@@ -9514,14 +9674,14 @@
     "code": "365270"
   },
   {
-    "stock": "웹젠",
+    "stock": "현대지에프홀딩스",
     "count": 1,
     "reports": [
       {
-        "title": "시간이 더 필요하다",
-        "broker": "신한투자증권",
-        "date": "26.08.07",
-        "pdf_url": ""
+        "title": "높은 주주환월과 주주 우호적 지배구조 개편",
+        "broker": "SK증권",
+        "date": "26.08.10",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/64/20260810_company_483126000.pdf"
       }
     ],
     "scores": {
@@ -9531,7 +9691,7 @@
       "fundamental": 5,
       "total": 15
     },
-    "code": "069080"
+    "code": "005440"
   },
   {
     "stock": "가온전선",
@@ -9572,26 +9732,6 @@
       "total": 15
     },
     "code": "298540"
-  },
-  {
-    "stock": "서희건설",
-    "count": 1,
-    "reports": [
-      {
-        "title": "지역주택조합 시장을 선도하는 탁월한 원가경..",
-        "broker": "NICE평가정보",
-        "date": "26.08.07",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/69/20260807_company_272490000.pdf"
-      }
-    ],
-    "scores": {
-      "attention": 10,
-      "momentum": 0,
-      "technical": 0,
-      "fundamental": 5,
-      "total": 15
-    },
-    "code": "035890"
   },
   {
     "stock": "기산텔레콤",
@@ -9674,46 +9814,6 @@
     "code": "014950"
   },
   {
-    "stock": "한스바이오메드",
-    "count": 1,
-    "reports": [
-      {
-        "title": "외형 성장 지속, 수익성은 재정비 국면",
-        "broker": "유안타증권",
-        "date": "26.08.18",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/18/20260818_company_539636000.pdf"
-      }
-    ],
-    "scores": {
-      "attention": 10,
-      "momentum": 0,
-      "technical": 0,
-      "fundamental": 5,
-      "total": 15
-    },
-    "code": "042520"
-  },
-  {
-    "stock": "리센스메디컬",
-    "count": 1,
-    "reports": [
-      {
-        "title": "안녕하세요리센스입니다잘부탁드립니다",
-        "broker": "SK증권",
-        "date": "26.08.18",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/64/20260818_company_797279000.pdf"
-      }
-    ],
-    "scores": {
-      "attention": 10,
-      "momentum": 0,
-      "technical": 0,
-      "fundamental": 5,
-      "total": 15
-    },
-    "code": "394420"
-  },
-  {
     "stock": "백산",
     "count": 1,
     "reports": [
@@ -9734,14 +9834,14 @@
     "code": "035150"
   },
   {
-    "stock": "코리안리",
+    "stock": "아이마켓코리아",
     "count": 1,
     "reports": [
       {
-        "title": "호실적이나 구조적 성장이라고 보기는 어려움",
-        "broker": "iM증권",
+        "title": "배당률 7%, 은행보다 낫다",
+        "broker": "IBK투자증권",
         "date": "26.08.18",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/61/20260818_company_878600000.pdf"
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/40/20260818_company_310657000.pdf"
       }
     ],
     "scores": {
@@ -9751,7 +9851,7 @@
       "fundamental": 5,
       "total": 15
     },
-    "code": "003690"
+    "code": "122900"
   },
   {
     "stock": "유한양행",
@@ -9774,34 +9874,14 @@
     "code": "000100"
   },
   {
-    "stock": "선익시스템",
+    "stock": "전진건설로봇",
     "count": 1,
     "reports": [
       {
-        "title": "실적 부진 끝, 다가오는 반등의 시간",
-        "broker": "IBK투자증권",
-        "date": "26.08.20",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/40/20260820_company_175675000.pdf"
-      }
-    ],
-    "scores": {
-      "attention": 10,
-      "momentum": 0,
-      "technical": 0,
-      "fundamental": 5,
-      "total": 15
-    },
-    "code": "171090"
-  },
-  {
-    "stock": "씨엠티엑스",
-    "count": 1,
-    "reports": [
-      {
-        "title": "2Q26P Review: 11분기 연속 매출 성장세 지속",
+        "title": "2Q26 Review: 글로벌 인프라 및 재건 수요 기..",
         "broker": "유진투자증권",
-        "date": "26.08.21",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/63/20260821_company_739786000.pdf"
+        "date": "26.08.24",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/63/20260824_company_818288000.pdf"
       }
     ],
     "scores": {
@@ -9811,7 +9891,7 @@
       "fundamental": 5,
       "total": 15
     },
-    "code": "388210"
+    "code": "079900"
   },
   {
     "stock": "카카오페이",
@@ -9874,26 +9954,6 @@
     "code": "017940"
   },
   {
-    "stock": "넥스틴",
-    "count": 1,
-    "reports": [
-      {
-        "title": "시간이 필요해",
-        "broker": "신한투자증권",
-        "date": "26.08.25",
-        "pdf_url": ""
-      }
-    ],
-    "scores": {
-      "attention": 10,
-      "momentum": 0,
-      "technical": 0,
-      "fundamental": 5,
-      "total": 15
-    },
-    "code": "348210"
-  },
-  {
     "stock": "파크시스템스",
     "count": 1,
     "reports": [
@@ -9914,26 +9974,6 @@
     "code": "140860"
   },
   {
-    "stock": "NH투자증권",
-    "count": 1,
-    "reports": [
-      {
-        "title": "업종 투심이 부진할 때 최선의 선택지",
-        "broker": "iM증권",
-        "date": "26.08.25",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/61/20260825_company_25846000.pdf"
-      }
-    ],
-    "scores": {
-      "attention": 10,
-      "momentum": 0,
-      "technical": 0,
-      "fundamental": 5,
-      "total": 15
-    },
-    "code": "005940"
-  },
-  {
     "stock": "우리금융지주",
     "count": 1,
     "reports": [
@@ -9952,26 +9992,6 @@
       "total": 15
     },
     "code": "316140"
-  },
-  {
-    "stock": "천보",
-    "count": 1,
-    "reports": [
-      {
-        "title": "NDR 후기: 실적 바닥 통과 구간, 북미 OEM 서..",
-        "broker": "키움증권",
-        "date": "26.08.27",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/39/20260827_company_497301000.pdf"
-      }
-    ],
-    "scores": {
-      "attention": 10,
-      "momentum": 0,
-      "technical": 0,
-      "fundamental": 5,
-      "total": 15
-    },
-    "code": "278280"
   },
   {
     "stock": "한국자산신탁",
@@ -10014,14 +10034,14 @@
     "code": "010950"
   },
   {
-    "stock": "TKG휴켐스",
+    "stock": "아스플로",
     "count": 1,
     "reports": [
       {
-        "title": "2배의 EV/EBITDA가 정상화되기 위해 필요한 ..",
-        "broker": "IBK투자증권",
+        "title": "시공 부품에서 장비 부품으로, 2026년이 진입..",
+        "broker": "한국IR협의회",
         "date": "26.08.28",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/40/20260828_company_335456000.pdf"
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/74/20260828_company_36877000.pdf"
       }
     ],
     "scores": {
@@ -10031,7 +10051,7 @@
       "fundamental": 5,
       "total": 15
     },
-    "code": "069260"
+    "code": "159010"
   },
   {
     "stock": "호텔신라",
@@ -10094,26 +10114,6 @@
     "code": "086790"
   },
   {
-    "stock": "팜스토리",
-    "count": 1,
-    "reports": [
-      {
-        "title": "안정적인 영업 실적과 주주환원의 확대",
-        "broker": "한국IR협의회",
-        "date": "26.09.02",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/74/20260902_company_688043000.pdf"
-      }
-    ],
-    "scores": {
-      "attention": 10,
-      "momentum": 0,
-      "technical": 0,
-      "fundamental": 5,
-      "total": 15
-    },
-    "code": "027710"
-  },
-  {
     "stock": "씨앤씨인터내셔널",
     "count": 1,
     "reports": [
@@ -10132,6 +10132,26 @@
       "total": 15
     },
     "code": "352480"
+  },
+  {
+    "stock": "월덱스",
+    "count": 1,
+    "reports": [
+      {
+        "title": "이익 성장과 주주환원이 그리는 밸류업",
+        "broker": "한국IR협의회",
+        "date": "26.09.04",
+        "pdf_url": "https://stock.pstatic.net/stock-research/company/74/20260904_company_712284000.pdf"
+      }
+    ],
+    "scores": {
+      "attention": 10,
+      "momentum": 0,
+      "technical": 0,
+      "fundamental": 5,
+      "total": 15
+    },
+    "code": "101160"
   },
   {
     "stock": "데이원컴퍼니",
@@ -10172,26 +10192,6 @@
       "total": 15
     },
     "code": "278470"
-  },
-  {
-    "stock": "바이오솔루션",
-    "count": 1,
-    "reports": [
-      {
-        "title": "연골재생치료, 이제 시작일지도 모른다",
-        "broker": "한국IR협의회",
-        "date": "26.09.07",
-        "pdf_url": "https://stock.pstatic.net/stock-research/company/74/20260907_company_510362000.pdf"
-      }
-    ],
-    "scores": {
-      "attention": 10,
-      "momentum": 0,
-      "technical": 0,
-      "fundamental": 5,
-      "total": 15
-    },
-    "code": "086820"
   },
   {
     "stock": "클리오",
